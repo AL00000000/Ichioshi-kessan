@@ -12690,7 +12690,7 @@
         "name": "オータケ",
         "time": "13:00\n（実績）",
         "type": "1Q",
-        "isWatchlist": false
+        "isWatchlist": true
       },
       {
         "code": "7494",
@@ -12916,7 +12916,7 @@
       {
         "code": "7488",
         "name": "ヤガミ",
-        "time": "15:00\n（予定）",
+        "time": "15:00\n（実績）",
         "type": "2Q",
         "isWatchlist": false
       }
@@ -12925,7 +12925,7 @@
       {
         "code": "3329",
         "name": "東和フードサービス",
-        "time": "11:40\n（予定）",
+        "time": "14:20\n（実績）",
         "type": "2Q",
         "isWatchlist": false
       }
@@ -13078,6 +13078,13 @@
         "isWatchlist": false
       },
       {
+        "code": "391A",
+        "name": "山忠",
+        "time": "14:00\n（予定）",
+        "type": "2Q",
+        "isWatchlist": false
+      },
+      {
         "code": "3930",
         "name": "はてな",
         "time": "12:00\n（予定）",
@@ -13144,7 +13151,9 @@
         "type": "本決算",
         "isWatchlist": true,
         "lastMentioned": "20261118",
-        "mentionCount": 1
+        "mentionCount": 1,
+        "lastMentionedPriceChange": -0.16,
+        "lastMentionedPriceChangeType": "同日"
       },
       {
         "code": "3665",

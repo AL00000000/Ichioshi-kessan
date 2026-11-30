@@ -1,8 +1,8 @@
 {
   "generatedFrom": {
-    "historyEntries": 171,
-    "watchlistCodes": 660,
-    "scheduleEntries": 1065
+    "historyEntries": 176,
+    "watchlistCodes": 667,
+    "scheduleEntries": 686
   },
   "days": {
     "20260706": [
@@ -749,7 +749,7 @@
         "lastMentionedPriceChange": -3.78,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 69410.0,
-        "preEarningsChange": 54.76,
+        "preEarningsChange": 54.0,
         "preEarningsFromDate": "20261130"
       }
     ],
@@ -1633,7 +1633,7 @@
         "type": "本決算",
         "lastMentioned": "20260603",
         "mentionCount": 1,
-        "lastMentionedPriceChange": -1.26,
+        "lastMentionedPriceChange": -1.34,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 2304.0,
         "preEarningsChange": 1.63,
@@ -1651,7 +1651,7 @@
         "lastMentionedPriceChange": 1.69,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 324.0,
-        "preEarningsChange": -1.52,
+        "preEarningsChange": -0.92,
         "preEarningsFromDate": "20261130"
       },
       {
@@ -1664,7 +1664,7 @@
         "lastMentionedPriceChange": 4.26,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 5620.0,
-        "preEarningsChange": 0.72,
+        "preEarningsChange": 0.54,
         "preEarningsFromDate": "20261130"
       }
     ],
@@ -3604,7 +3604,7 @@
         "lastMentionedPriceChange": 2.29,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 2943.0,
-        "preEarningsChange": 1.9,
+        "preEarningsChange": 2.05,
         "preEarningsFromDate": "20261130"
       },
       {
@@ -3617,7 +3617,7 @@
         "lastMentionedPriceChange": -12.27,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 51230.0,
-        "preEarningsChange": 14.23,
+        "preEarningsChange": 13.67,
         "preEarningsFromDate": "20261130"
       },
       {
@@ -3630,7 +3630,7 @@
         "lastMentionedPriceChange": -3.62,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 510.0,
-        "preEarningsChange": 3.03,
+        "preEarningsChange": 2.41,
         "preEarningsFromDate": "20261130"
       }
     ],
@@ -5048,7 +5048,7 @@
       {
         "code": "2590",
         "name": "ダイドーグループホールディングス",
-        "time": "15:30\n（予定）",
+        "time": "15:30\n（実績）",
         "type": "3Q",
         "lastMentioned": "20260827",
         "mentionCount": 3,
@@ -5061,7 +5061,7 @@
       {
         "code": "7590",
         "name": "タカショー",
-        "time": "15:30\n（予定）",
+        "time": "15:30\n（実績）",
         "type": "3Q",
         "lastMentioned": "20260825",
         "mentionCount": 1,
@@ -5076,7 +5076,7 @@
       {
         "code": "3031",
         "name": "ラクーンホールディングス",
-        "time": "15:45\n（予定）",
+        "time": "15:30\n（実績）",
         "type": "2Q",
         "lastMentioned": "20260831",
         "mentionCount": 1,
@@ -5089,14 +5089,14 @@
       {
         "code": "4369",
         "name": "トリケミカル研究所",
-        "time": "15:30\n（予定）",
+        "time": "15:30\n（実績）",
         "type": "3Q",
         "lastMentioned": "20260831",
         "mentionCount": 2,
         "lastMentionedPriceChange": -0.16,
         "lastMentionedPriceChangeType": "翌営業日",
-        "referenceClose": 2843.0,
-        "preEarningsChange": 18.02,
+        "referenceClose": 2848.0,
+        "preEarningsChange": 18.22,
         "preEarningsFromDate": "20261120"
       }
     ],
@@ -5120,7 +5120,7 @@
         "type": "1Q",
         "lastMentioned": "20260603",
         "mentionCount": 1,
-        "lastMentionedPriceChange": -1.26,
+        "lastMentionedPriceChange": -1.34,
         "lastMentionedPriceChangeType": "翌営業日"
       }
     ],
@@ -5408,6 +5408,16 @@
         "type": "2Q",
         "lastMentioned": "20260310",
         "mentionCount": 1
+      },
+      {
+        "code": "3161",
+        "name": "アゼアス",
+        "time": "16:30\n（予定）",
+        "type": "2Q",
+        "lastMentioned": "20261127",
+        "mentionCount": 1,
+        "lastMentionedPriceChange": 0.59,
+        "lastMentionedPriceChangeType": "翌営業日"
       },
       {
         "code": "3399",
