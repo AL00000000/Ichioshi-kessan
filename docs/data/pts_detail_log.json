@@ -3128,14 +3128,18 @@
       "ptsOpen": 578.5,
       "ptsOpenTime": "17:00　11/30",
       "ptsHighEarly": 578.5,
-      "ptsHighEarlyTime": "17:00　11/30"
+      "ptsHighEarlyTime": "17:00　11/30",
+      "ptsHighFinal": 606.0,
+      "ptsHighFinalTime": "22:18　11/30"
     },
     "4369": {
       "name": "トリケミカル研究所",
       "ptsOpen": 2600.0,
       "ptsOpenTime": "17:00　11/30",
       "ptsHighEarly": 2642.0,
-      "ptsHighEarlyTime": "17:02　11/30"
+      "ptsHighEarlyTime": "17:02　11/30",
+      "ptsHighFinal": 2688.0,
+      "ptsHighFinalTime": "19:28　11/30"
     }
   }
 }
