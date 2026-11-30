@@ -3121,5 +3121,21 @@
       "nextDayClose": 389.0
     }
   },
-  "20261127": {}
+  "20261127": {},
+  "20261130": {
+    "3031": {
+      "name": "ラクーンホールディングス",
+      "ptsOpen": 578.5,
+      "ptsOpenTime": "17:00　11/30",
+      "ptsHighEarly": 578.5,
+      "ptsHighEarlyTime": "17:00　11/30"
+    },
+    "4369": {
+      "name": "トリケミカル研究所",
+      "ptsOpen": 2600.0,
+      "ptsOpenTime": "17:00　11/30",
+      "ptsHighEarly": 2642.0,
+      "ptsHighEarlyTime": "17:02　11/30"
+    }
+  }
 }
