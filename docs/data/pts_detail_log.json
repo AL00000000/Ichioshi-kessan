@@ -3130,7 +3130,10 @@
       "ptsHighEarly": 578.5,
       "ptsHighEarlyTime": "17:00　11/30",
       "ptsHighFinal": 606.0,
-      "ptsHighFinalTime": "22:18　11/30"
+      "ptsHighFinalTime": "22:18　11/30",
+      "nextDayHigh": 594.0,
+      "nextDayHighTime": "11:07",
+      "nextDayClose": 586.0
     },
     "4369": {
       "name": "トリケミカル研究所",
@@ -3139,7 +3142,10 @@
       "ptsHighEarly": 2642.0,
       "ptsHighEarlyTime": "17:02　11/30",
       "ptsHighFinal": 2688.0,
-      "ptsHighFinalTime": "19:28　11/30"
+      "ptsHighFinalTime": "19:28　11/30",
+      "nextDayHigh": 2711.0,
+      "nextDayHighTime": "12:30",
+      "nextDayClose": 2610.0
     }
   }
 }
