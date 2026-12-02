@@ -3152,7 +3152,10 @@
     "2593": {
       "name": "伊藤園",
       "ptsHighFinal": 3352.0,
-      "ptsHighFinalTime": "23:12　12/01"
+      "ptsHighFinalTime": "23:12　12/01",
+      "nextDayHigh": 3498.0,
+      "nextDayHighTime": "15:30",
+      "nextDayClose": 3498.0
     }
   }
 }
