@@ -3168,5 +3168,35 @@
       "nextDayHighTime": "14:02",
       "nextDayClose": 2668.0
     }
+  },
+  "20261204": {
+    "1873": {
+      "name": "日本ハウスホールディングス",
+      "ptsOpen": 365.0,
+      "ptsOpenTime": "17:02　12/04",
+      "ptsHighEarly": 369.0,
+      "ptsHighEarlyTime": "17:03　12/04"
+    },
+    "436A": {
+      "name": "サイバーソリューションズ",
+      "ptsOpen": 1650.0,
+      "ptsOpenTime": "17:01　12/04",
+      "ptsHighEarly": 1650.0,
+      "ptsHighEarlyTime": "17:01　12/04"
+    },
+    "4707": {
+      "name": "キタック",
+      "ptsOpen": 308.0,
+      "ptsOpenTime": "17:01　12/04",
+      "ptsHighEarly": 308.0,
+      "ptsHighEarlyTime": "17:01　12/04"
+    },
+    "9678": {
+      "name": "カナモト",
+      "ptsOpen": 5630.0,
+      "ptsOpenTime": "17:02　12/04",
+      "ptsHighEarly": 5630.0,
+      "ptsHighEarlyTime": "17:02　12/04"
+    }
   }
 }
