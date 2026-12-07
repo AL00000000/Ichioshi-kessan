@@ -3177,7 +3177,10 @@
       "ptsHighEarly": 369.0,
       "ptsHighEarlyTime": "17:03　12/04",
       "ptsHighFinal": 369.0,
-      "ptsHighFinalTime": "17:03　12/04"
+      "ptsHighFinalTime": "17:03　12/04",
+      "nextDayHigh": 355.0,
+      "nextDayHighTime": "09:50",
+      "nextDayClose": 345.0
     },
     "436A": {
       "name": "サイバーソリューションズ",
@@ -3186,7 +3189,10 @@
       "ptsHighEarly": 1650.0,
       "ptsHighEarlyTime": "17:01　12/04",
       "ptsHighFinal": 1702.0,
-      "ptsHighFinalTime": "20:17　12/04"
+      "ptsHighFinalTime": "20:17　12/04",
+      "nextDayHigh": 1779.0,
+      "nextDayHighTime": "09:20",
+      "nextDayClose": 1654.0
     },
     "4707": {
       "name": "キタック",
@@ -3195,7 +3201,10 @@
       "ptsHighEarly": 308.0,
       "ptsHighEarlyTime": "17:01　12/04",
       "ptsHighFinal": 319.0,
-      "ptsHighFinalTime": "21:17　12/04"
+      "ptsHighFinalTime": "21:17　12/04",
+      "nextDayHigh": 321.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 308.0
     },
     "9678": {
       "name": "カナモト",
@@ -3204,7 +3213,10 @@
       "ptsHighEarly": 5630.0,
       "ptsHighEarlyTime": "17:02　12/04",
       "ptsHighFinal": 5680.0,
-      "ptsHighFinalTime": "19:25　12/04"
+      "ptsHighFinalTime": "19:25　12/04",
+      "nextDayHigh": 6230.0,
+      "nextDayHighTime": "13:59",
+      "nextDayClose": 6170.0
     }
   }
 }
