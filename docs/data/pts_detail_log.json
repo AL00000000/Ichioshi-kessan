@@ -3218,5 +3218,17 @@
       "nextDayHighTime": "13:59",
       "nextDayClose": 6170.0
     }
+  },
+  "20261207": {
+    "3854": {
+      "name": "アイル"
+    },
+    "7856": {
+      "name": "萩原工業",
+      "ptsOpen": 1747.0,
+      "ptsOpenTime": "17:01　12/07",
+      "ptsHighEarly": 1747.0,
+      "ptsHighEarlyTime": "17:01　12/07"
+    }
   }
 }
