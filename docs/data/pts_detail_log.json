@@ -3221,14 +3221,18 @@
   },
   "20261207": {
     "3854": {
-      "name": "アイル"
+      "name": "アイル",
+      "ptsHighFinal": 2397.0,
+      "ptsHighFinalTime": "23:56　12/07"
     },
     "7856": {
       "name": "萩原工業",
       "ptsOpen": 1747.0,
       "ptsOpenTime": "17:01　12/07",
       "ptsHighEarly": 1747.0,
-      "ptsHighEarlyTime": "17:01　12/07"
+      "ptsHighEarlyTime": "17:01　12/07",
+      "ptsHighFinal": 1765.0,
+      "ptsHighFinalTime": "17:40　12/07"
     }
   }
 }
