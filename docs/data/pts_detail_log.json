@@ -3223,7 +3223,10 @@
     "3854": {
       "name": "アイル",
       "ptsHighFinal": 2397.0,
-      "ptsHighFinalTime": "23:56　12/07"
+      "ptsHighFinalTime": "23:56　12/07",
+      "nextDayHigh": 2356.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 2294.0
     },
     "7856": {
       "name": "萩原工業",
@@ -3232,7 +3235,10 @@
       "ptsHighEarly": 1747.0,
       "ptsHighEarlyTime": "17:01　12/07",
       "ptsHighFinal": 1765.0,
-      "ptsHighFinalTime": "17:40　12/07"
+      "ptsHighFinalTime": "17:40　12/07",
+      "nextDayHigh": 1793.0,
+      "nextDayHighTime": "09:45",
+      "nextDayClose": 1767.0
     }
   }
 }
