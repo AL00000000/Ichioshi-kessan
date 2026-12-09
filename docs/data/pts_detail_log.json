@@ -3297,17 +3297,23 @@
       "ptsOpen": 3505.0,
       "ptsOpenTime": "17:03　12/09",
       "ptsHighEarly": 3505.0,
-      "ptsHighEarlyTime": "17:03　12/09"
+      "ptsHighEarlyTime": "17:03　12/09",
+      "ptsHighFinal": 3505.0,
+      "ptsHighFinalTime": "17:03　12/09"
     },
     "5132": {
       "name": "ｐｌｕｓｚｅｒｏ",
       "ptsOpen": 1400.0,
       "ptsOpenTime": "17:01　12/09",
       "ptsHighEarly": 1440.0,
-      "ptsHighEarlyTime": "17:01　12/09"
+      "ptsHighEarlyTime": "17:01　12/09",
+      "ptsHighFinal": 1440.0,
+      "ptsHighFinalTime": "17:01　12/09"
     },
     "7064": {
-      "name": "ハウテレビジョン"
+      "name": "ハウテレビジョン",
+      "ptsHighFinal": 929.8,
+      "ptsHighFinalTime": "22:46　12/09"
     }
   }
 }
