@@ -3290,5 +3290,24 @@
       "nextDayHighTime": "09:13",
       "nextDayClose": 6130.0
     }
+  },
+  "20261209": {
+    "2751": {
+      "name": "テンポスホールディングス",
+      "ptsOpen": 3505.0,
+      "ptsOpenTime": "17:03　12/09",
+      "ptsHighEarly": 3505.0,
+      "ptsHighEarlyTime": "17:03　12/09"
+    },
+    "5132": {
+      "name": "ｐｌｕｓｚｅｒｏ",
+      "ptsOpen": 1400.0,
+      "ptsOpenTime": "17:01　12/09",
+      "ptsHighEarly": 1440.0,
+      "ptsHighEarlyTime": "17:01　12/09"
+    },
+    "7064": {
+      "name": "ハウテレビジョン"
+    }
   }
 }
