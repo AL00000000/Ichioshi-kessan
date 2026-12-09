@@ -3249,22 +3249,34 @@
       "ptsHighEarly": 1200.0,
       "ptsHighEarlyTime": "17:00　12/08",
       "ptsHighFinal": 1200.0,
-      "ptsHighFinalTime": "17:00　12/08"
+      "ptsHighFinalTime": "17:00　12/08",
+      "nextDayHigh": 999.0,
+      "nextDayHighTime": "09:12",
+      "nextDayClose": 939.0
     },
     "3180": {
       "name": "ビューティガレージ",
       "ptsHighFinal": 1418.0,
-      "ptsHighFinalTime": "17:47　12/08"
+      "ptsHighFinalTime": "17:47　12/08",
+      "nextDayHigh": 1419.0,
+      "nextDayHighTime": "15:24",
+      "nextDayClose": 1410.0
     },
     "4287": {
       "name": "ジャストプランニング",
       "ptsHighFinal": 500.0,
-      "ptsHighFinalTime": "17:48　12/08"
+      "ptsHighFinalTime": "17:48　12/08",
+      "nextDayHigh": 506.0,
+      "nextDayHighTime": "13:46",
+      "nextDayClose": 501.0
     },
     "4880": {
       "name": "セルソース",
       "ptsHighFinal": 254.5,
-      "ptsHighFinalTime": "17:33　12/08"
+      "ptsHighFinalTime": "17:33　12/08",
+      "nextDayHigh": 261.0,
+      "nextDayHighTime": "15:04",
+      "nextDayClose": 258.0
     },
     "6387": {
       "name": "サムコ",
@@ -3273,7 +3285,10 @@
       "ptsHighEarly": 7000.0,
       "ptsHighEarlyTime": "17:00　12/08",
       "ptsHighFinal": 7280.0,
-      "ptsHighFinalTime": "20:59　12/08"
+      "ptsHighFinalTime": "20:59　12/08",
+      "nextDayHigh": 7170.0,
+      "nextDayHighTime": "09:13",
+      "nextDayClose": 6130.0
     }
   }
 }
