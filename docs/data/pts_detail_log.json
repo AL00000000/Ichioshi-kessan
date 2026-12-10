@@ -3299,7 +3299,10 @@
       "ptsHighEarly": 3505.0,
       "ptsHighEarlyTime": "17:03　12/09",
       "ptsHighFinal": 3505.0,
-      "ptsHighFinalTime": "17:03　12/09"
+      "ptsHighFinalTime": "17:03　12/09",
+      "nextDayHigh": 3600.0,
+      "nextDayHighTime": "11:14",
+      "nextDayClose": 3555.0
     },
     "5132": {
       "name": "ｐｌｕｓｚｅｒｏ",
@@ -3308,12 +3311,18 @@
       "ptsHighEarly": 1440.0,
       "ptsHighEarlyTime": "17:01　12/09",
       "ptsHighFinal": 1440.0,
-      "ptsHighFinalTime": "17:01　12/09"
+      "ptsHighFinalTime": "17:01　12/09",
+      "nextDayHigh": 1330.0,
+      "nextDayHighTime": "09:15",
+      "nextDayClose": 1176.0
     },
     "7064": {
       "name": "ハウテレビジョン",
       "ptsHighFinal": 929.8,
-      "ptsHighFinalTime": "22:46　12/09"
+      "ptsHighFinalTime": "22:46　12/09",
+      "nextDayHigh": 924.0,
+      "nextDayHighTime": "09:54",
+      "nextDayClose": 915.0
     }
   }
 }
