@@ -3324,5 +3324,74 @@
       "nextDayHighTime": "09:54",
       "nextDayClose": 915.0
     }
+  },
+  "20261210": {
+    "1433": {
+      "name": "ベステラ"
+    },
+    "1844": {
+      "name": "大盛工業",
+      "ptsOpen": 345.0,
+      "ptsOpenTime": "17:00　12/10",
+      "ptsHighEarly": 345.0,
+      "ptsHighEarlyTime": "17:00　12/10"
+    },
+    "215A": {
+      "name": "タイミー",
+      "ptsOpen": 1438.0,
+      "ptsOpenTime": "17:00　12/10",
+      "ptsHighEarly": 1438.0,
+      "ptsHighEarlyTime": "17:00　12/10"
+    },
+    "2375": {
+      "name": "ギグワークス",
+      "ptsOpen": 200.0,
+      "ptsOpenTime": "17:02　12/10",
+      "ptsHighEarly": 206.0,
+      "ptsHighEarlyTime": "17:03　12/10"
+    },
+    "2983": {
+      "name": "アールプランナー"
+    },
+    "350A": {
+      "name": "デジタルグリッド"
+    },
+    "4422": {
+      "name": "ＶＡＬＵＥＮＥＸ",
+      "ptsOpen": 586.0,
+      "ptsOpenTime": "17:01　12/10",
+      "ptsHighEarly": 586.0,
+      "ptsHighEarlyTime": "17:01　12/10"
+    },
+    "5031": {
+      "name": "モイ",
+      "ptsOpen": 290.1,
+      "ptsOpenTime": "17:00　12/10",
+      "ptsHighEarly": 290.1,
+      "ptsHighEarlyTime": "17:00　12/10"
+    },
+    "6966": {
+      "name": "三井ハイテック",
+      "ptsOpen": 781.0,
+      "ptsOpenTime": "17:00　12/10",
+      "ptsHighEarly": 783.0,
+      "ptsHighEarlyTime": "17:00　12/10"
+    },
+    "7777": {
+      "name": "スリー・ディー・マトリックス",
+      "ptsOpen": 336.0,
+      "ptsOpenTime": "17:00　12/10",
+      "ptsHighEarly": 360.0,
+      "ptsHighEarlyTime": "17:01　12/10"
+    },
+    "9627": {
+      "name": "アインホールディングス"
+    },
+    "9636": {
+      "name": "きんえい"
+    },
+    "9692": {
+      "name": "シーイーシー"
+    }
   }
 }
