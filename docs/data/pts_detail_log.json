@@ -3416,5 +3416,77 @@
       "ptsHighFinalTime": "19:17　12/10"
     }
   },
-  "20261212": {}
+  "20261212": {},
+  "20261211": {
+    "2923": {
+      "name": "サトウ食品"
+    },
+    "3161": {
+      "name": "アゼアス",
+      "ptsHighFinal": 680.0,
+      "ptsHighFinalTime": "23:14　12/11"
+    },
+    "3399": {
+      "name": "丸千代山岡家",
+      "ptsHighFinal": 5035.0,
+      "ptsHighFinalTime": "22:19　12/11"
+    },
+    "3524": {
+      "name": "日東製網"
+    },
+    "3657": {
+      "name": "ポールトゥウィンホールディングス",
+      "ptsHighFinal": 337.0,
+      "ptsHighFinalTime": "20:38　12/11"
+    },
+    "4075": {
+      "name": "ブレインズテクノロジー",
+      "ptsHighFinal": 900.0,
+      "ptsHighFinalTime": "18:03　12/11"
+    },
+    "4382": {
+      "name": "ＨＥＲＯＺ",
+      "ptsHighFinal": 728.0,
+      "ptsHighFinalTime": "17:00　12/11"
+    },
+    "446A": {
+      "name": "ノースサンド",
+      "ptsHighFinal": 2950.0,
+      "ptsHighFinalTime": "17:01　12/11"
+    },
+    "456A": {
+      "name": "ＨＵＭＡＮ　ＭＡＤＥ",
+      "ptsHighFinal": 1790.0,
+      "ptsHighFinalTime": "20:13　12/11"
+    },
+    "5572": {
+      "name": "Ｒｉｄｇｅ－ｉ",
+      "ptsHighFinal": 3066.0,
+      "ptsHighFinalTime": "17:48　12/11"
+    },
+    "6309": {
+      "name": "巴工業",
+      "ptsHighFinal": 1960.0,
+      "ptsHighFinalTime": "17:28　12/11"
+    },
+    "6898": {
+      "name": "トミタ電機"
+    },
+    "7850": {
+      "name": "総合商研"
+    },
+    "7878": {
+      "name": "光・彩"
+    },
+    "9236": {
+      "name": "ジャパンＭ＆Ａソリューション",
+      "ptsHighFinal": 1642.0,
+      "ptsHighFinalTime": "21:06　12/11"
+    },
+    "9262": {
+      "name": "シルバーライフ",
+      "ptsHighFinal": 650.0,
+      "ptsHighFinalTime": "17:04　12/11"
+    }
+  }
 }
