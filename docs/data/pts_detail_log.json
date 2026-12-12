@@ -3419,74 +3419,122 @@
   "20261212": {},
   "20261211": {
     "2923": {
-      "name": "サトウ食品"
+      "name": "サトウ食品",
+      "nextDayHigh": 6970.0,
+      "nextDayHighTime": "14:25",
+      "nextDayClose": 6970.0
     },
     "3161": {
       "name": "アゼアス",
       "ptsHighFinal": 680.0,
-      "ptsHighFinalTime": "23:14　12/11"
+      "ptsHighFinalTime": "23:14　12/11",
+      "nextDayHigh": 673.0,
+      "nextDayHighTime": "09:01",
+      "nextDayClose": 667.0
     },
     "3399": {
       "name": "丸千代山岡家",
       "ptsHighFinal": 5035.0,
-      "ptsHighFinalTime": "22:19　12/11"
+      "ptsHighFinalTime": "22:19　12/11",
+      "nextDayHigh": 5430.0,
+      "nextDayHighTime": "09:03",
+      "nextDayClose": 5100.0
     },
     "3524": {
-      "name": "日東製網"
+      "name": "日東製網",
+      "nextDayHigh": 1424.0,
+      "nextDayHighTime": "10:53",
+      "nextDayClose": 1411.0
     },
     "3657": {
       "name": "ポールトゥウィンホールディングス",
       "ptsHighFinal": 337.0,
-      "ptsHighFinalTime": "20:38　12/11"
+      "ptsHighFinalTime": "20:38　12/11",
+      "nextDayHigh": 356.0,
+      "nextDayHighTime": "13:00",
+      "nextDayClose": 332.0
     },
     "4075": {
       "name": "ブレインズテクノロジー",
       "ptsHighFinal": 900.0,
-      "ptsHighFinalTime": "18:03　12/11"
+      "ptsHighFinalTime": "18:03　12/11",
+      "nextDayHigh": 978.0,
+      "nextDayHighTime": "15:14",
+      "nextDayClose": 948.0
     },
     "4382": {
       "name": "ＨＥＲＯＺ",
       "ptsHighFinal": 728.0,
-      "ptsHighFinalTime": "17:00　12/11"
+      "ptsHighFinalTime": "17:00　12/11",
+      "nextDayHigh": 703.0,
+      "nextDayHighTime": "10:13",
+      "nextDayClose": 674.0
     },
     "446A": {
       "name": "ノースサンド",
       "ptsHighFinal": 2950.0,
-      "ptsHighFinalTime": "17:01　12/11"
+      "ptsHighFinalTime": "17:01　12/11",
+      "nextDayHigh": 3160.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 2887.0
     },
     "456A": {
       "name": "ＨＵＭＡＮ　ＭＡＤＥ",
       "ptsHighFinal": 1790.0,
-      "ptsHighFinalTime": "20:13　12/11"
+      "ptsHighFinalTime": "20:13　12/11",
+      "nextDayHigh": 1856.0,
+      "nextDayHighTime": "09:08",
+      "nextDayClose": 1800.0
     },
     "5572": {
       "name": "Ｒｉｄｇｅ－ｉ",
       "ptsHighFinal": 3066.0,
-      "ptsHighFinalTime": "17:48　12/11"
+      "ptsHighFinalTime": "17:48　12/11",
+      "nextDayHigh": 2633.0,
+      "nextDayHighTime": "09:19",
+      "nextDayClose": 2566.0
     },
     "6309": {
       "name": "巴工業",
       "ptsHighFinal": 1960.0,
-      "ptsHighFinalTime": "17:28　12/11"
+      "ptsHighFinalTime": "17:28　12/11",
+      "nextDayHigh": 1958.0,
+      "nextDayHighTime": "09:08",
+      "nextDayClose": 1915.0
     },
     "6898": {
-      "name": "トミタ電機"
+      "name": "トミタ電機",
+      "nextDayHigh": 6100.0,
+      "nextDayHighTime": "13:12",
+      "nextDayClose": 6000.0
     },
     "7850": {
-      "name": "総合商研"
+      "name": "総合商研",
+      "nextDayHigh": 808.0,
+      "nextDayHighTime": "15:30",
+      "nextDayClose": 808.0
     },
     "7878": {
-      "name": "光・彩"
+      "name": "光・彩",
+      "nextDayHigh": 910.0,
+      "nextDayHighTime": "13:50",
+      "nextDayClose": 880.0
     },
     "9236": {
       "name": "ジャパンＭ＆Ａソリューション",
       "ptsHighFinal": 1642.0,
-      "ptsHighFinalTime": "21:06　12/11"
+      "ptsHighFinalTime": "21:06　12/11",
+      "nextDayHigh": 1941.0,
+      "nextDayHighTime": "15:30",
+      "nextDayClose": 1941.0
     },
     "9262": {
       "name": "シルバーライフ",
       "ptsHighFinal": 650.0,
-      "ptsHighFinalTime": "17:04　12/11"
+      "ptsHighFinalTime": "17:04　12/11",
+      "nextDayHigh": 636.0,
+      "nextDayHighTime": "14:48",
+      "nextDayClose": 629.0
     }
   }
 }
