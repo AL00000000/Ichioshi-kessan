@@ -7219,27 +7219,35 @@
       "ptsOpen": 1920.0,
       "ptsOpenTime": "17:00　12/14",
       "ptsHighEarly": 1920.0,
-      "ptsHighEarlyTime": "17:00　12/14"
+      "ptsHighEarlyTime": "17:00　12/14",
+      "ptsHighFinal": 1920.0,
+      "ptsHighFinalTime": "17:00　12/14"
     },
     "4014": {
       "name": "カラダノート",
       "ptsOpen": 437.0,
       "ptsOpenTime": "17:00　12/14",
       "ptsHighEarly": 437.0,
-      "ptsHighEarlyTime": "17:00　12/14"
+      "ptsHighEarlyTime": "17:00　12/14",
+      "ptsHighFinal": 440.5,
+      "ptsHighFinalTime": "21:07　12/14"
     },
     "460A": {
       "name": "ＢＲＡＮＵ",
       "ptsOpen": 1400.0,
       "ptsOpenTime": "17:00　12/14",
       "ptsHighEarly": 1405.0,
-      "ptsHighEarlyTime": "17:02　12/14"
+      "ptsHighEarlyTime": "17:02　12/14",
+      "ptsHighFinal": 1485.0,
+      "ptsHighFinalTime": "19:07　12/14"
     },
     "500A": {
       "name": "ＴＯブックス"
     },
     "7131": {
-      "name": "のむら産業"
+      "name": "のむら産業",
+      "ptsHighFinal": 3370.0,
+      "ptsHighFinalTime": "20:25　12/14"
     }
   }
 }
