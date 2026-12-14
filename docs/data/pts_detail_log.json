@@ -7209,5 +7209,37 @@
       "nextDayHighTime": null,
       "nextDayClose": 1920.0
     }
+  },
+  "20261214": {
+    "3248": {
+      "name": "アールエイジ"
+    },
+    "3441": {
+      "name": "山王",
+      "ptsOpen": 1920.0,
+      "ptsOpenTime": "17:00　12/14",
+      "ptsHighEarly": 1920.0,
+      "ptsHighEarlyTime": "17:00　12/14"
+    },
+    "4014": {
+      "name": "カラダノート",
+      "ptsOpen": 437.0,
+      "ptsOpenTime": "17:00　12/14",
+      "ptsHighEarly": 437.0,
+      "ptsHighEarlyTime": "17:00　12/14"
+    },
+    "460A": {
+      "name": "ＢＲＡＮＵ",
+      "ptsOpen": 1400.0,
+      "ptsOpenTime": "17:00　12/14",
+      "ptsHighEarly": 1405.0,
+      "ptsHighEarlyTime": "17:02　12/14"
+    },
+    "500A": {
+      "name": "ＴＯブックス"
+    },
+    "7131": {
+      "name": "のむら産業"
+    }
   }
 }
