@@ -24,6 +24,8 @@ def load():
     d["確実買"] = (d.l / d.nl.astype(float) - 1) * 100         # 夜の安値で買い、翌日の安値で売っても
     d["前者売"] = (1 - d.l / d.nh.astype(float)) * 100         # 夜の高値で売り、翌日の安値で買い戻す
     d["確実売"] = (1 - d.h / d.nh.astype(float)) * 100
+    c = list(TR) + ["nogap", "dcgap", "前者買", "確実買", "前者売", "確実売"]
+    d[c] = d[c].round(6)     # 小数の誤差で「ちょうど-10%」などが境目からこぼれるのを防ぐ
     return d
 
 
