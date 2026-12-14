@@ -6386,13 +6386,19 @@
   "20261211": {
     "2923": {
       "name": "サトウ食品",
-      "pts": {}
+      "pts": {},
+      "nextDayHigh": 6970.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 6870.0
     },
     "3161": {
       "name": "アゼアス",
       "ptsHighFinal": 680.0,
       "ptsHighFinalTime": "23:14　12/11",
-      "pts": {}
+      "pts": {},
+      "nextDayHigh": 675.0,
+      "nextDayHighTime": "09:13",
+      "nextDayClose": 668.0
     },
     "3399": {
       "name": "丸千代山岡家",
@@ -6407,11 +6413,17 @@
           5035.0,
           "12/11 22:19"
         ]
-      }
+      },
+      "nextDayHigh": 4730.0,
+      "nextDayHighTime": "09:17",
+      "nextDayClose": 4415.0
     },
     "3524": {
       "name": "日東製網",
-      "pts": {}
+      "pts": {},
+      "nextDayHigh": 1424.0,
+      "nextDayHighTime": "11:24",
+      "nextDayClose": 1423.0
     },
     "3657": {
       "name": "ポールトゥウィンホールディングス",
@@ -6426,7 +6438,10 @@
           327.0,
           "12/11 18:13"
         ]
-      }
+      },
+      "nextDayHigh": 339.0,
+      "nextDayHighTime": "09:01",
+      "nextDayClose": 330.0
     },
     "4075": {
       "name": "ブレインズテクノロジー",
@@ -6441,7 +6456,10 @@
           881.0,
           "12/11 22:45"
         ]
-      }
+      },
+      "nextDayHigh": 948.0,
+      "nextDayHighTime": "09:03",
+      "nextDayClose": 910.0
     },
     "4382": {
       "name": "ＨＥＲＯＺ",
@@ -6456,7 +6474,10 @@
           728.0,
           "12/11 17:00"
         ]
-      }
+      },
+      "nextDayHigh": 688.0,
+      "nextDayHighTime": "09:05",
+      "nextDayClose": 637.0
     },
     "446A": {
       "name": "ノースサンド",
@@ -6467,7 +6488,10 @@
           2950.0,
           "12/11 17:01"
         ]
-      }
+      },
+      "nextDayHigh": 3225.0,
+      "nextDayHighTime": "09:12",
+      "nextDayClose": 2901.0
     },
     "456A": {
       "name": "ＨＵＭＡＮ　ＭＡＤＥ",
@@ -6478,7 +6502,10 @@
           1740.0,
           "12/11 17:25"
         ]
-      }
+      },
+      "nextDayHigh": 1826.0,
+      "nextDayHighTime": "15:30",
+      "nextDayClose": 1826.0
     },
     "5572": {
       "name": "Ｒｉｄｇｅ－ｉ",
@@ -6501,7 +6528,10 @@
           3066.0,
           "12/11 20:49"
         ]
-      }
+      },
+      "nextDayHigh": 3070.0,
+      "nextDayHighTime": "15:30",
+      "nextDayClose": 3070.0
     },
     "6309": {
       "name": "巴工業",
@@ -6516,19 +6546,31 @@
           1930.0,
           "12/11 20:38"
         ]
-      }
+      },
+      "nextDayHigh": 2043.0,
+      "nextDayHighTime": "09:43",
+      "nextDayClose": 1976.0
     },
     "6898": {
       "name": "トミタ電機",
-      "pts": {}
+      "pts": {},
+      "nextDayHigh": 6000.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 6000.0
     },
     "7850": {
       "name": "総合商研",
-      "pts": {}
+      "pts": {},
+      "nextDayHigh": 808.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 803.0
     },
     "7878": {
       "name": "光・彩",
-      "pts": {}
+      "pts": {},
+      "nextDayHigh": 900.0,
+      "nextDayHighTime": "10:24",
+      "nextDayClose": 892.0
     },
     "9236": {
       "name": "ジャパンＭ＆Ａソリューション",
@@ -6547,7 +6589,10 @@
           1580.0,
           "12/11 23:56"
         ]
-      }
+      },
+      "nextDayHigh": 1696.0,
+      "nextDayHighTime": "09:18",
+      "nextDayClose": 1587.0
     },
     "9262": {
       "name": "シルバーライフ",
@@ -6562,7 +6607,10 @@
           645.0,
           "12/11 17:09"
         ]
-      }
+      },
+      "nextDayHigh": 689.0,
+      "nextDayHighTime": "09:42",
+      "nextDayClose": 684.0
     }
   },
   "20260706": {
