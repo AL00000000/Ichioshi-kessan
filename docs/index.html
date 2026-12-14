@@ -202,7 +202,7 @@
   <h2 id="detail-title"></h2>
   <table class="detail">
     <thead>
-      <tr><th>発表時刻</th><th>銘柄名</th><th>種別</th><th>決算前5営業日の騰落率</th><th>前回イチオシ決算掲載日</th><th>前回の騰落率</th><th>夜間PTS(始値/高値)</th><th>翌営業日場中(高値/終値)</th></tr>
+      <tr><th>発表時刻</th><th>銘柄名</th><th>種別</th><th>決算前5営業日の騰落率</th><th>前回イチオシ決算掲載日</th><th>前回の騰落率</th><th>決算当夜のPTS</th><th>翌営業日の場中</th><th>翌営業日の夜のPTS</th></tr>
     </thead>
     <tbody id="detail-body"></tbody>
   </table>
@@ -314,7 +314,10 @@ function showDetail(dateStr, items) {
 
     function pctFromRef(price) {
       if (typeof price !== "number" || typeof refClose !== "number" || !refClose) return null;
-      return (price - refClose) / refClose * 100;
+      // 基準値は後の株式分割で調整されるが、記録した値段は当時のまま。2倍以上ずれていれば分割とみなす
+      const r = price / refClose;
+      const k = r > 1.8 ? Math.round(r) : (r < 0.55 ? 1 / Math.round(1 / r) : 1);
+      return (price / k - refClose) / refClose * 100;
     }
 
     let ptsHtml = "―";
@@ -348,6 +351,19 @@ function showDetail(dateStr, items) {
       }
       nextDayHtml = parts.length ? parts.join(" / ") : "―";
     }
+    // 4本値がそろっている記録はこちらで出す(始・高・安・終。騰落率は決算前の終値比、値段と時刻はカーソルで)
+    function ohlcHtml(b) {
+      if (!b) return null;
+      const out = [["o", "始"], ["h", "高"], ["l", "安"], ["c", "終"]].map(([k, lab]) => {
+        const v = Array.isArray(b[k]) ? b[k][0] : b[k], t = Array.isArray(b[k]) ? b[k][1] : "";
+        const p = pctFromRef(v);
+        return p === null ? "" : `<span style="white-space:nowrap" title="${v.toLocaleString("ja-JP")}円 ${t}">${lab}${pctSpan(p)}</span>`;
+      }).filter(Boolean);
+      return out.length ? out.join(" / ") : null;
+    }
+    if (pts.pts && pts.pts.o && pts.pts.h && pts.pts.l && pts.pts.c) ptsHtml = ohlcHtml(pts.pts) || ptsHtml;
+    nextDayHtml = ohlcHtml(pts.nextDay) || nextDayHtml;
+    const nextPtsHtml = ohlcHtml(pts.nextPts) || "―";
     tr.innerHTML = `
       <td>${it.time.replace("\n"," ")}</td>
       <td>${it.isWatchlist ? '<span class="star" title="イチオシ決算で過去に言及">★</span> ' : ""}${it.name} <span class="code">(${it.code})</span></td>
@@ -357,6 +373,7 @@ function showDetail(dateStr, items) {
       <td>${changeHtml}</td>
       <td>${ptsHtml}</td>
       <td>${nextDayHtml}</td>
+      <td>${nextPtsHtml}</td>
     `;
     body.appendChild(tr);
   });

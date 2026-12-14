@@ -42,7 +42,7 @@ def _parse_row(tr):
     time_text = None
     if time_tag:
         time_text = time_tag.get_text(strip=True)
-    return label, price, time_text
+    return label, price, time_text, (time_tag.get("datetime") if time_tag else None)
 
 
 def fetch_stock_page(code: str):
@@ -66,8 +66,8 @@ def get_pts_table(soup):
     for tr in table.find_all("tr"):
         parsed = _parse_row(tr)
         if parsed:
-            label, price, time_text = parsed
-            result[label] = {"price": price, "time": time_text}
+            label, price, time_text, at = parsed
+            result[label] = {"price": price, "time": time_text, "at": at}
     return result or None
 
 
@@ -86,6 +86,6 @@ def get_today_session_table(soup):
     for tr in table.find_all("tr"):
         parsed = _parse_row(tr)
         if parsed:
-            label, price, time_text = parsed
-            result[label] = {"price": price, "time": time_text}
+            label, price, time_text, at = parsed
+            result[label] = {"price": price, "time": time_text, "at": at}
     return result or None

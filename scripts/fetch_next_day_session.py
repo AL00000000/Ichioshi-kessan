@@ -16,6 +16,9 @@ LOG_PATH = DATA_DIR / "pts_detail_log.json"
 
 def main():
     today = jst_today()
+    if today.weekday() >= 5:     # 土日に遅れて動くと、金曜決算の「翌日」に金曜自身の値が入ってしまう
+        print("土日は場中が無いため記録しない", file=sys.stderr)
+        return
     target = prev_business_day(today)
     target_str = target.strftime("%Y%m%d")
 

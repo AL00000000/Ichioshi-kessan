@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 browser_profile/
+
+# PTS運営元のデータ。規約で再配布不可のため公開しない
+local/
