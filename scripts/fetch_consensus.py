@@ -1,6 +1,7 @@
-"""Yahooファイナンス(米国版)からアナリスト予想の平均を少しずつ取り、local/consensus/ に日付つきで貯める(手元だけ・公開しない)。
-予想がある銘柄は5日ごと、無い銘柄は30日ごとに見直す。1回の上限は引数(既定600)。
-1行 = {d:取得日, c:コード, y:{期間:[期末,EPS予想,人数,売上予想,7日前,30日前,60日前,90日前]}, h:[[四半期末,EPS予想,EPS実績]], t:[目標株価,人数], cur:通貨}"""
+"""Yahooファイナンス(米国版)のアナリスト予想を、取れる項目すべて local/consensus/raw/{取得日}.jsonl.gz に貯める(手元だけ)。
+予想がある銘柄は毎日、無い銘柄は30日ごとに見直す。1回の上限は引数(既定2600)。途中で止まっても、その日の続きから再開できる。
+1行 = {d:取得日, c:コード, r:{項目名: 中身}}。数値は raw だけ残す。"""
+import gzip
 import json
 import sys
 import time
@@ -11,11 +12,13 @@ import openpyxl
 import requests
 
 OUT = Path(__file__).parent.parent / "local" / "consensus"
-OUT.mkdir(parents=True, exist_ok=True)
+(OUT / "raw").mkdir(parents=True, exist_ok=True)
 ST = OUT / "state.json"
 state = json.loads(ST.read_text(encoding="utf-8")) if ST.exists() else {}  # {code: [最後に見た日, 予想ありか]}
-cap = int(sys.argv[1]) if len(sys.argv) > 1 else 600
+cap = int(sys.argv[1]) if len(sys.argv) > 1 else 2600
 today = date.today()
+MODULES = ("earningsTrend,earningsHistory,earnings,financialData,recommendationTrend,upgradeDowngradeHistory,"
+           "calendarEvents,defaultKeyStatistics,summaryDetail")
 
 
 def universe():
@@ -27,9 +30,26 @@ def universe():
 
 def due(c):
     if c not in state:
-        return 999
+        return 500
     n = (today - date.fromisoformat(state[c][0])).days
-    return n if n >= (5 if state[c][1] else 30) else 0
+    if state[c][1]:
+        return 1000 + n if n >= 1 else 0  # 予想がある銘柄を先に
+    return n if n >= 30 else 0
+
+
+def slim(o):
+    if isinstance(o, dict):
+        if "raw" in o:
+            return o["raw"]
+        return {k: v for k, v in ((k, slim(v)) for k, v in o.items() if k not in ("maxAge", "fmt", "longFmt")) if v not in (None, {}, [], "")}
+    return [slim(i) for i in o] if isinstance(o, list) else o
+
+
+def has_estimate(r):
+    for t in r.get("earningsTrend", {}).get("trend", []):
+        if "avg" in t.get("earningsEstimate", {}) or t.get("revenueEstimate", {}).get("avg"):
+            return True
+    return bool(r.get("financialData", {}).get("targetMeanPrice"))
 
 
 ses = requests.Session()
@@ -44,15 +64,14 @@ def crumb():
     return r.text
 
 
-raw = lambda o, k: (o.get(k) or {}).get("raw")  # noqa: E731
 todo = sorted((c for c in dict.fromkeys(universe()) if due(c)), key=lambda c: -due(c))[:cap]
-cr, got, bad, run = crumb(), 0, 0, 0
-with (OUT / f"{today:%Y-%m}.jsonl").open("a", encoding="utf-8") as f:
+got = bad = run = 0
+cr = crumb() if todo else ""
+with gzip.open(OUT / "raw" / f"{today}.jsonl.gz", "at", encoding="utf-8") as f:
     for i, c in enumerate(todo):
         time.sleep(1.5)
         try:
-            r = ses.get(f"https://query1.finance.yahoo.com/v10/finance/quoteSummary/{c}.T", timeout=30,
-                        params={"modules": "earningsTrend,earningsHistory,financialData", "crumb": cr})
+            r = ses.get(f"https://query1.finance.yahoo.com/v10/finance/quoteSummary/{c}.T", timeout=30, params={"modules": MODULES, "crumb": cr})
         except requests.RequestException:
             r = None
         if r is None or r.status_code not in (200, 404):
@@ -65,21 +84,14 @@ with (OUT / f"{today:%Y-%m}.jsonl").open("a", encoding="utf-8") as f:
                 cr = crumb()
             continue
         run = 0
-        res = (r.json().get("quoteSummary", {}).get("result") or [{}])[0] if r.status_code == 200 else {}
-        y = {}
-        for t in res.get("earningsTrend", {}).get("trend", []):
-            e, v, p = t.get("earningsEstimate") or {}, t.get("revenueEstimate") or {}, t.get("epsTrend") or {}
-            if t.get("period") in ("0q", "+1q", "0y", "+1y") and (raw(e, "avg") is not None or raw(v, "avg")):
-                y[t["period"]] = [t.get("endDate"), raw(e, "avg"), raw(e, "numberOfAnalysts"), raw(v, "avg")] + [raw(p, k) for k in ("7daysAgo", "30daysAgo", "60daysAgo", "90daysAgo")]
-        h = [[(q.get("quarter") or {}).get("fmt"), raw(q, "epsEstimate"), raw(q, "epsActual")] for q in res.get("earningsHistory", {}).get("history", [])]
-        fd = res.get("financialData", {})
-        if y or any(q[1] is not None for q in h):
+        res = slim((r.json().get("quoteSummary", {}).get("result") or [{}])[0]) if r.status_code == 200 else {}
+        ok = has_estimate(res)
+        if ok:
             got += 1
-            f.write(json.dumps({"d": str(today), "c": c, "y": y, "h": h, "t": [raw(fd, "targetMeanPrice"), raw(fd, "numberOfAnalystOpinions")],
-                                "cur": fd.get("financialCurrency")}, ensure_ascii=False) + "\n")
-            f.flush()
-        state[c] = [str(today), bool(y)]
+            f.write(json.dumps({"d": str(today), "c": c, "r": res}, ensure_ascii=False, separators=(",", ":")) + "\n")
+        state[c] = [str(today), ok]
         if i % 50 == 0:
+            f.flush()
             ST.write_text(json.dumps(state), encoding="utf-8")
             print(i, len(todo), "予想あり", got, flush=True)
 ST.write_text(json.dumps(state), encoding="utf-8")

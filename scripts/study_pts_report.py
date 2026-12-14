@@ -17,7 +17,7 @@ def rows(x, tab, side):
     s = 1 if side == "買" else -1
     y = x.copy()
     for k, c in (("r1", "nc"), ("r2", "o"), ("r3", "c")):
-        y[k] = (y[c] / y.no - 1) * 100 if s == 1 else (y.no / y[c] - 1) * 100
+        y[k] = (y[c] / y.no - 1) * 100 if s == 1 else (1 - y[c] / y.no) * 100
     y["best"], y["sure"] = (y["前者買"], y["確実買"]) if s == 1 else (y["前者売"], y["確実売"])
     y["tab"], y["side"], y["gap"], y["tai"] = tab, side if s == 1 else "❗売", y.nogap, y.taishaku.astype(int)
     for c in ("gap", "r1", "r2", "r3", "best", "sure"):
@@ -57,7 +57,7 @@ sm = (summ(k[k.nogap <= -10], "買", "夜の始値が終値より10%以上安い
 m = a[a.tab == "機械的"]
 raw = d.nogap.reindex(m.index)  # 表示用に丸めた値で分けると境目の銘柄がずれる
 PER = [("2026年7月以降", "20260701", "20261231"), ("2026年前半(1〜6月)", "20260101", "20260630"), ("2026年全部", "20260101", "20261231"), ("全期間(2025年6月30日〜)", "0", "9")]
-GRP = [("買いと❗売りの合計", m.side != ""), ("買い 合計(5%以上安い)", m.side == "買"), ("　10%以上安い", (m.side == "買") & (raw <= -10)),
+GRP = [("買い 合計(5%以上安い)", m.side == "買"), ("　10%以上安い", (m.side == "買") & (raw <= -10)),
        ("　5〜10%安い", (m.side == "買") & (raw > -10)), ("❗売り(10%以上高い・貸借)", m.side == "❗売")]
 pt = ""
 for g, mask in GRP:
@@ -82,7 +82,7 @@ button,input,select{background:#21252f;color:#e4e6eb;border:1px solid #333844;pa
 ❗売 = 夜間PTSは信用取引ができないため、決算前に現物買いと信用売りを同じ株数で持つ「事前両建て」が必要。貸借は2026年12月1日時点。</p>
 __FIND__
 <div class=scr><table><tr><th>条件<th>範囲<th>決済<th>件数<th>平均<th>中央値<th>勝率<th>+3%以上<th>-3%以下</tr>__SUM__</table></div>
-<b>機械的に売買した分の期間別(決算日で分けた)</b><div class=scr><table><tr><th rowspan=2>売買<th rowspan=2>期間<th rowspan=2>件数<th colspan=2>夜始→夜終<th colspan=2>夜始→翌始<th colspan=2>夜始→翌終</tr><tr><th>平均<th>中央値<th>平均<th>中央値<th>平均<th>中央値</tr>__PER__</table></div>
+<b>機械的に売買した分の期間別(決算日で分けた)</b><p>1回ごとの損益%を、件数で割った平均と、真ん中の値。買いは夜の始値で買って売るまで、❗売りは夜の始値で売って買い戻すまでで、どちらも利益がプラス。</p><div class=scr><table><tr><th rowspan=2>売買<th rowspan=2>期間<th rowspan=2>件数<th colspan=2>夜始→夜終<th colspan=2>夜始→翌始<th colspan=2>夜始→翌終</tr><tr><th>平均<th>中央値<th>平均<th>中央値<th>平均<th>中央値</tr>__PER__</table></div>
 <div id=tabs><button data-t=機械的>機械的に売買した全件(負けも含む)</button><button data-t=3%以上>3%以上の差が出た全件(後から見た最大)</button><button data-t=修正のみ>業績修正だけの発表(3%以上)</button></div>
 <select id=sd><option value="">買いと売り<option>買<option>❗売</select>
 <select id=vl><option value=0>売買代金すべて<option value=1000000>100万円以上<option value=10000000>1000万円以上<option value=100000000>1億円以上</select>

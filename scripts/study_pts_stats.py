@@ -22,8 +22,8 @@ def load():
     d["dcgap"] = (d.dc.astype(float) / d.base - 1) * 100
     d["前者買"] = (d.h / d.nl.astype(float) - 1) * 100         # 夜の安値で買い、翌日の高値で売る
     d["確実買"] = (d.l / d.nl.astype(float) - 1) * 100         # 夜の安値で買い、翌日の安値で売っても
-    d["前者売"] = (d.nh.astype(float) / d.l - 1) * 100         # 夜の高値で売り、翌日の安値で買い戻す
-    d["確実売"] = (d.nh.astype(float) / d.h - 1) * 100
+    d["前者売"] = (1 - d.l / d.nh.astype(float)) * 100         # 夜の高値で売り、翌日の安値で買い戻す
+    d["確実売"] = (1 - d.h / d.nh.astype(float)) * 100
     return d
 
 
@@ -92,7 +92,7 @@ if __name__ == "__main__":
                     y = x[sel]
                     px = lim[sel] if kind == "夜中に触れた" else y.no.astype(float)
                     for ex, col in (("翌始", "o"), ("翌終", "c")):
-                        ret = (y[col] / px - 1) * 100 if side == "買" else (px / y[col] - 1) * 100
+                        ret = (y[col] / px - 1) * 100 if side == "買" else (1 - y[col] / px) * 100
                         out.append(dict(対象=name, 売買=side, X=X, 約定=kind, 決済=ex, **stat(ret, y.date)))
     pd.set_option("display.max_rows", 500)
     print(pd.DataFrame(out).to_string(index=False))
