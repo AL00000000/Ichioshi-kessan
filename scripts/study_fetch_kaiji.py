@@ -1,7 +1,7 @@
 """検証用: 決算の夜に買った各件の材料を local/study に貯める。途中から再開できる。
 1 株探の決算ニュース見出し(銘柄ごと・過去分込み) → news/{コード}.json
-2 翌営業日の材料ニュース見出しと「前日に動いた銘柄」の本文 → zairyo/{日付}.json
-3 3パターンのどれかが±5%以上の件の当日の開示PDFの文章 → kaiji/{日付}_{コード}.json.gz
+2 3パターンのどれかが±5%以上の件の当日の開示PDFの文章 → kaiji/{日付}_{コード}.json.gz (stage3.done)
+3 翌営業日の材料ニュースの題名 → zairyo/{日付}.json (stage2.done)
 株探の robots.txt(Crawl-delay: 3)に合わせ、同じホストへは1件ずつ3秒以上あける。"""
 import gzip
 import json
@@ -62,29 +62,6 @@ for i, c in enumerate(codes):
         print("見出し", i, len(codes), flush=True)
 (S / "stage1.done").touch()
 
-big = d.groupby("next").size()
-for nx in big[big >= 15].index:
-    f = S / "zairyo" / f"{nx}.json"
-    if f.exists():
-        continue
-    rows, n, end = [], 1, 1
-    while n <= end:
-        t = get(f"{B}/news/marketnews/?category=2&date={nx}&page={n}") or ""
-        end = max([end] + [int(x) for x in re.findall(r"[?&;]page=(\d+)", t)])
-        m = re.search(r"<table[^>]*s_news_list.*?</table>", t, re.S)
-        for tr in re.findall(r"<tr.*?</tr>", m[0] if m else "", re.S):
-            a, b = re.search(r'datetime="([^"]+)"', tr), re.search(r'b=(n\d+)[^>]*>(.*?)</a>', tr, re.S)
-            if a and b and "米国株" not in b[2]:
-                rows.append([a[1][:16], re.findall(r'data-code="(\w+)"', tr), b[1], text(b[2]), ""])
-        n += 1
-    for r in rows:
-        if "前日に動いた銘柄" in r[3]:
-            m = re.search(r"<article.*?</article>", get(f"{B}/news/marketnews/?b={r[2]}") or "", re.S)
-            r[4] = text(m[0]) if m else ""
-    save(f, rows)
-    print("材料", nx, end, "p", len(rows), flush=True)
-(S / "stage2.done").touch()
-
 q, OUT = queue.Queue(), S / "kaiji"
 
 
@@ -129,3 +106,25 @@ q.put(None)
 th.join()
 (S / "stage3.done").touch()
 print("完了", flush=True)
+
+# 一覧の題名だけを使う。本文は古いものが有料会員限定なので取りに行かない
+big = d.groupby("next").size()
+for nx in big[big >= 15].index:
+    f = S / "zairyo" / f"{nx}.json"
+    if f.exists():
+        continue
+    rows, n, end = [], 1, 1
+    while n <= end:
+        t = get(f"{B}/news/marketnews/?category=2&date={nx}&page={n}") or ""
+        end = max([end] + [int(x) for x in re.findall(r"[?&;]page=(\d+)", t)])
+        m = re.search(r"<table[^>]*s_news_list.*?</table>", t, re.S)
+        for tr in re.findall(r"<tr.*?</tr>", m[0] if m else "", re.S):
+            a, b = re.search(r'datetime="([^"]+)"', tr), re.findall(r"<td.*?</td>", tr, re.S)
+            if a and b and "米国株" not in b[-1]:
+                rows.append([a[1][:16], text(b[-1])])
+        n += 1
+    if not rows:
+        raise RuntimeError(f"材料ニュースが0件: {nx}")
+    save(f, rows)
+    print("材料", nx, end, "p", len(rows), flush=True)
+(S / "stage2.done").touch()
