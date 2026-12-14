@@ -16,6 +16,8 @@ VAL = [0, 1e6, 1e7, 1e8, np.inf]
 
 def load():
     d = pd.read_pickle(S / "rows.pkl")
+    px = ["base", "dc", "no", "nh", "nl", "nc", "o", "h", "l", "c"]
+    d[px] = d[px].astype(float).round(1)     # 株価の小数のごみ(5323.999878など)を0.1円単位にそろえる
     for n, (a, b) in TR.items():
         d[n] = (d[b].astype(float) / d[a].astype(float) - 1) * 100
     d["nogap"] = (d.no.astype(float) / d.base - 1) * 100     # 夜始値が東証終値から何%動いたか
