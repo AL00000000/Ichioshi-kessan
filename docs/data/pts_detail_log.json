@@ -7598,30 +7598,42 @@
       "ptsOpen": 3400.0,
       "ptsOpenTime": "17:01　12/15",
       "ptsHighEarly": 3470.0,
-      "ptsHighEarlyTime": "17:02　12/15"
+      "ptsHighEarlyTime": "17:02　12/15",
+      "ptsHighFinal": 3470.0,
+      "ptsHighFinalTime": "17:02　12/15"
     },
     "2424": {
-      "name": "ブラス"
+      "name": "ブラス",
+      "ptsHighFinal": 656.0,
+      "ptsHighFinalTime": "17:28　12/15"
     },
     "4174": {
       "name": "アピリッツ",
       "ptsOpen": 1057.0,
       "ptsOpenTime": "17:01　12/15",
       "ptsHighEarly": 1057.0,
-      "ptsHighEarlyTime": "17:01　12/15"
+      "ptsHighEarlyTime": "17:01　12/15",
+      "ptsHighFinal": 1060.0,
+      "ptsHighFinalTime": "17:43　12/15"
     },
     "4431": {
-      "name": "スマレジ"
+      "name": "スマレジ",
+      "ptsHighFinal": 3159.5,
+      "ptsHighFinalTime": "17:10　12/15"
     },
     "4627": {
-      "name": "ナトコ"
+      "name": "ナトコ",
+      "ptsHighFinal": 2110.1,
+      "ptsHighFinalTime": "18:26　12/15"
     },
     "4666": {
       "name": "パーク２４",
       "ptsOpen": 1745.0,
       "ptsOpenTime": "17:00　12/15",
       "ptsHighEarly": 1799.0,
-      "ptsHighEarlyTime": "17:00　12/15"
+      "ptsHighEarlyTime": "17:00　12/15",
+      "ptsHighFinal": 1799.0,
+      "ptsHighFinalTime": "17:00　12/15"
     },
     "5079": {
       "name": "ノバック"
@@ -7631,38 +7643,50 @@
       "ptsOpen": 2737.0,
       "ptsOpenTime": "17:00　12/15",
       "ptsHighEarly": 2737.0,
-      "ptsHighEarlyTime": "17:00　12/15"
+      "ptsHighEarlyTime": "17:00　12/15",
+      "ptsHighFinal": 2737.0,
+      "ptsHighFinalTime": "17:00　12/15"
     },
     "5218": {
       "name": "オハラ",
       "ptsOpen": 2022.0,
       "ptsOpenTime": "17:01　12/15",
       "ptsHighEarly": 2030.0,
-      "ptsHighEarlyTime": "17:01　12/15"
+      "ptsHighEarlyTime": "17:01　12/15",
+      "ptsHighFinal": 2051.0,
+      "ptsHighFinalTime": "17:05　12/15"
     },
     "604A": {
       "name": "ビーエイブル",
       "ptsOpen": 880.0,
       "ptsOpenTime": "17:02　12/15",
       "ptsHighEarly": 885.0,
-      "ptsHighEarlyTime": "17:03　12/15"
+      "ptsHighEarlyTime": "17:03　12/15",
+      "ptsHighFinal": 919.9,
+      "ptsHighFinalTime": "17:39　12/15"
     },
     "6838": {
       "name": "多摩川ホールディングス",
       "ptsOpen": 950.0,
       "ptsOpenTime": "17:00　12/15",
       "ptsHighEarly": 1020.0,
-      "ptsHighEarlyTime": "17:04　12/15"
+      "ptsHighEarlyTime": "17:04　12/15",
+      "ptsHighFinal": 1040.0,
+      "ptsHighFinalTime": "17:04　12/15"
     },
     "7983": {
-      "name": "ミロク"
+      "name": "ミロク",
+      "ptsHighFinal": 1065.0,
+      "ptsHighFinalTime": "17:50　12/15"
     },
     "9279": {
       "name": "ギフトホールディングス",
       "ptsOpen": 2000.0,
       "ptsOpenTime": "17:00　12/15",
       "ptsHighEarly": 2065.1,
-      "ptsHighEarlyTime": "17:04　12/15"
+      "ptsHighEarlyTime": "17:04　12/15",
+      "ptsHighFinal": 2260.0,
+      "ptsHighFinalTime": "23:57　12/15"
     }
   }
 }
