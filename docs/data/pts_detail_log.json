@@ -7588,5 +7588,81 @@
       "nextDayHighTime": "12:50",
       "nextDayClose": 3445.0
     }
+  },
+  "20261215": {
+    "1383": {
+      "name": "ベルグアース"
+    },
+    "212A": {
+      "name": "フィットイージー",
+      "ptsOpen": 3400.0,
+      "ptsOpenTime": "17:01　12/15",
+      "ptsHighEarly": 3470.0,
+      "ptsHighEarlyTime": "17:02　12/15"
+    },
+    "2424": {
+      "name": "ブラス"
+    },
+    "4174": {
+      "name": "アピリッツ",
+      "ptsOpen": 1057.0,
+      "ptsOpenTime": "17:01　12/15",
+      "ptsHighEarly": 1057.0,
+      "ptsHighEarlyTime": "17:01　12/15"
+    },
+    "4431": {
+      "name": "スマレジ"
+    },
+    "4627": {
+      "name": "ナトコ"
+    },
+    "4666": {
+      "name": "パーク２４",
+      "ptsOpen": 1745.0,
+      "ptsOpenTime": "17:00　12/15",
+      "ptsHighEarly": 1799.0,
+      "ptsHighEarlyTime": "17:00　12/15"
+    },
+    "5079": {
+      "name": "ノバック"
+    },
+    "5136": {
+      "name": "ｔｒｉｐｌａ",
+      "ptsOpen": 2737.0,
+      "ptsOpenTime": "17:00　12/15",
+      "ptsHighEarly": 2737.0,
+      "ptsHighEarlyTime": "17:00　12/15"
+    },
+    "5218": {
+      "name": "オハラ",
+      "ptsOpen": 2022.0,
+      "ptsOpenTime": "17:01　12/15",
+      "ptsHighEarly": 2030.0,
+      "ptsHighEarlyTime": "17:01　12/15"
+    },
+    "604A": {
+      "name": "ビーエイブル",
+      "ptsOpen": 880.0,
+      "ptsOpenTime": "17:02　12/15",
+      "ptsHighEarly": 885.0,
+      "ptsHighEarlyTime": "17:03　12/15"
+    },
+    "6838": {
+      "name": "多摩川ホールディングス",
+      "ptsOpen": 950.0,
+      "ptsOpenTime": "17:00　12/15",
+      "ptsHighEarly": 1020.0,
+      "ptsHighEarlyTime": "17:04　12/15"
+    },
+    "7983": {
+      "name": "ミロク"
+    },
+    "9279": {
+      "name": "ギフトホールディングス",
+      "ptsOpen": 2000.0,
+      "ptsOpenTime": "17:00　12/15",
+      "ptsHighEarly": 2065.1,
+      "ptsHighEarlyTime": "17:04　12/15"
+    }
   }
 }
