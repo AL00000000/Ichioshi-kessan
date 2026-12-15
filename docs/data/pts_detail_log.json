@@ -7460,7 +7460,10 @@
   "20261214": {
     "3248": {
       "name": "アールエイジ",
-      "pts": {}
+      "pts": {},
+      "nextDayHigh": 801.0,
+      "nextDayHighTime": "13:42",
+      "nextDayClose": 795.0
     },
     "3441": {
       "name": "山王",
@@ -7487,7 +7490,10 @@
           1885.0,
           "12/14 23:56"
         ]
-      }
+      },
+      "nextDayHigh": 1871.0,
+      "nextDayHighTime": "09:21",
+      "nextDayClose": 1677.0
     },
     "4014": {
       "name": "カラダノート",
@@ -7514,7 +7520,10 @@
           440.0,
           "12/14 23:17"
         ]
-      }
+      },
+      "nextDayHigh": 447.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 439.0
     },
     "460A": {
       "name": "ＢＲＡＮＵ",
@@ -7541,11 +7550,17 @@
           1407.0,
           "12/14 23:38"
         ]
-      }
+      },
+      "nextDayHigh": 1354.0,
+      "nextDayHighTime": "10:41",
+      "nextDayClose": 1271.0
     },
     "500A": {
       "name": "ＴＯブックス",
-      "pts": {}
+      "pts": {},
+      "nextDayHigh": 3310.0,
+      "nextDayHighTime": "12:35",
+      "nextDayClose": 3270.0
     },
     "7131": {
       "name": "のむら産業",
@@ -7568,7 +7583,10 @@
           3370.0,
           "12/14 20:25"
         ]
-      }
+      },
+      "nextDayHigh": 3490.0,
+      "nextDayHighTime": "12:50",
+      "nextDayClose": 3445.0
     }
   }
 }
