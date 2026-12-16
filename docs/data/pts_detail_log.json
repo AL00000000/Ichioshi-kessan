@@ -7657,7 +7657,10 @@
   "20261215": {
     "1383": {
       "name": "ベルグアース",
-      "pts": {}
+      "pts": {},
+      "nextDayHigh": 3135.0,
+      "nextDayHighTime": "09:02",
+      "nextDayClose": 3085.0
     },
     "212A": {
       "name": "フィットイージー",
@@ -7684,7 +7687,10 @@
           3420.0,
           "12/15 23:48"
         ]
-      }
+      },
+      "nextDayHigh": 3495.0,
+      "nextDayHighTime": "09:21",
+      "nextDayClose": 3495.0
     },
     "2424": {
       "name": "ブラス",
@@ -7707,7 +7713,10 @@
           656.0,
           "12/15 23:24"
         ]
-      }
+      },
+      "nextDayHigh": 650.0,
+      "nextDayHighTime": "09:03",
+      "nextDayClose": 631.0
     },
     "4174": {
       "name": "アピリッツ",
@@ -7734,7 +7743,10 @@
           1060.0,
           "12/15 18:42"
         ]
-      }
+      },
+      "nextDayHigh": 1009.0,
+      "nextDayHighTime": "14:18",
+      "nextDayClose": 982.0
     },
     "4431": {
       "name": "スマレジ",
@@ -7757,7 +7769,10 @@
           3005.0,
           "12/15 23:58"
         ]
-      }
+      },
+      "nextDayHigh": 2885.0,
+      "nextDayHighTime": "11:19",
+      "nextDayClose": 2844.0
     },
     "4627": {
       "name": "ナトコ",
@@ -7780,7 +7795,10 @@
           2091.0,
           "12/15 23:49"
         ]
-      }
+      },
+      "nextDayHigh": 2069.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 1953.0
     },
     "4666": {
       "name": "パーク２４",
@@ -7807,11 +7825,17 @@
           1732.0,
           "12/16 00:15"
         ]
-      }
+      },
+      "nextDayHigh": 1815.0,
+      "nextDayHighTime": "12:30",
+      "nextDayClose": 1805.0
     },
     "5079": {
       "name": "ノバック",
-      "pts": {}
+      "pts": {},
+      "nextDayHigh": 2297.0,
+      "nextDayHighTime": "09:13",
+      "nextDayClose": 2279.0
     },
     "5136": {
       "name": "ｔｒｉｐｌａ",
@@ -7838,7 +7862,10 @@
           2657.9,
           "12/15 23:51"
         ]
-      }
+      },
+      "nextDayHigh": 2602.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 2326.0
     },
     "5218": {
       "name": "オハラ",
@@ -7865,7 +7892,10 @@
           2000.0,
           "12/15 23:48"
         ]
-      }
+      },
+      "nextDayHigh": 2143.0,
+      "nextDayHighTime": "12:30",
+      "nextDayClose": 2143.0
     },
     "604A": {
       "name": "ビーエイブル",
@@ -7892,7 +7922,10 @@
           876.2,
           "12/15 23:59"
         ]
-      }
+      },
+      "nextDayHigh": 997.0,
+      "nextDayHighTime": "11:21",
+      "nextDayClose": 992.0
     },
     "6838": {
       "name": "多摩川ホールディングス",
@@ -7919,7 +7952,10 @@
           975.0,
           "12/15 23:57"
         ]
-      }
+      },
+      "nextDayHigh": 1003.0,
+      "nextDayHighTime": "09:46",
+      "nextDayClose": 930.0
     },
     "7983": {
       "name": "ミロク",
@@ -7942,7 +7978,10 @@
           1065.0,
           "12/15 17:50"
         ]
-      }
+      },
+      "nextDayHigh": 1071.0,
+      "nextDayHighTime": "09:04",
+      "nextDayClose": 1071.0
     },
     "9279": {
       "name": "ギフトホールディングス",
@@ -7969,7 +8008,10 @@
           2260.0,
           "12/15 23:57"
         ]
-      }
+      },
+      "nextDayHigh": 2325.0,
+      "nextDayHighTime": "09:23",
+      "nextDayClose": 2205.0
     }
   }
 }
