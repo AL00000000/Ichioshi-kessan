@@ -8289,7 +8289,10 @@
           1208.0,
           "12/17 23:57"
         ]
-      }
+      },
+      "nextDayHigh": 1252.0,
+      "nextDayHighTime": "13:50",
+      "nextDayClose": 1242.0
     }
   }
 }
