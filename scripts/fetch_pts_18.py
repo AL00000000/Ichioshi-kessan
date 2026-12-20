@@ -2,7 +2,9 @@
 平日18:16に実行。株探の夜間PTSランキング(下落→上昇)から、18時ごろの全銘柄のPTS価格と出来高を保存する。
 ランキングは15分遅れなので、18:16に取ると18:01ごろの値になる。行ごとに「何時現在」か(asof)を残す。
 保存先は local/pts18/YYYY-MM-DD.csv (gitの対象外。PTSのデータは公開しない)。
-  --test  時刻を問わず取得し、local/pts18/test.csv に保存する
+  --test        時刻を問わず取得し、保存先の test.csv に保存する
+  --at 17:10    18時ではなくこの時刻の値を残す(17:25に実行する。保存先は local/pts1710/)。
+                2026-12-20 本人の依頼「17時10分に買っていたら」を確かめるために追加
 """
 import csv
 import re
@@ -16,10 +18,16 @@ from bs4 import BeautifulSoup
 sys.path.insert(0, str(Path(__file__).parent))
 from pts_common import HEADERS, jst_today  # noqa: E402
 
-OUT = Path(__file__).parent.parent / "local" / "pts18"
+LOCAL = Path(__file__).parent.parent / "local"
 URL = "https://kabutan.jp/warning/pts_night_price_{}?market=0&capitalization=-1&dispmode=normal&stc=&stm=0&page={}"
 WAIT = 3.2  # robots.txt の Crawl-delay: 3
-FROM, TO = "17:55", "18:30"  # 1ページ目がこの範囲の値でなければ「18時の値」として残さない
+AT = "18:00"  # 1ページ目が AT の5分前〜30分後の値でなければ残さない
+
+
+def window(at):
+    h, m = map(int, at.split(":"))
+    f = lambda x: f"{x // 60:02d}:{x % 60:02d}"  # noqa: E731
+    return f(h * 60 + m - 5), f(h * 60 + m + 30)
 
 
 def num(s):
@@ -62,6 +70,9 @@ def parse(soup):
 
 def main():
     test = "--test" in sys.argv
+    at = sys.argv[sys.argv.index("--at") + 1] if "--at" in sys.argv else AT
+    FROM, TO = window(at)
+    OUT = LOCAL / ("pts18" if at == AT else "pts" + at.replace(":", ""))
     today = jst_today().isoformat()
     got = {}
     for kind in ("decrease", "increase"):
@@ -73,7 +84,7 @@ def main():
                     print(f"表示が{day}の値のため保存しない(休場日など)")
                     return 0
                 if kind == "decrease" and page == 1 and not FROM <= asof <= TO:
-                    print(f"{asof}現在の値で18時から離れているため保存しない", file=sys.stderr)
+                    print(f"{asof}現在の値で{at}から離れているため保存しない", file=sys.stderr)
                     return 1
             for r in rows:
                 got.setdefault(r[0], [day, asof, *r])  # 取得中に順位が動いて重なった分は先の値を残す
