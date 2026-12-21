@@ -1,8 +1,8 @@
 {
   "generatedFrom": {
-    "historyEntries": 186,
-    "watchlistCodes": 693,
-    "scheduleEntries": 542
+    "historyEntries": 191,
+    "watchlistCodes": 706,
+    "scheduleEntries": 565
   },
   "days": {
     "20260706": [
@@ -1507,7 +1507,7 @@
         "lastMentionedPriceChange": 2.96,
         "lastMentionedPriceChangeType": "同日",
         "referenceClose": 216.0,
-        "preEarningsChange": 5.88,
+        "preEarningsChange": 6.93,
         "preEarningsFromDate": "20261221"
       },
       {
@@ -1520,7 +1520,7 @@
         "lastMentionedPriceChange": 0.29,
         "lastMentionedPriceChangeType": "同日",
         "referenceClose": 1868.0,
-        "preEarningsChange": 38.99,
+        "preEarningsChange": 38.68,
         "preEarningsFromDate": "20261221"
       }
     ],
@@ -2399,7 +2399,7 @@
         "lastMentionedPriceChange": 18.38,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1263.0,
-        "preEarningsChange": 49.29,
+        "preEarningsChange": 49.82,
         "preEarningsFromDate": "20261221"
       },
       {
@@ -2425,7 +2425,7 @@
         "lastMentionedPriceChange": 9.83,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1397.0,
-        "preEarningsChange": 35.11,
+        "preEarningsChange": 34.2,
         "preEarningsFromDate": "20261221"
       },
       {
@@ -2438,7 +2438,7 @@
         "lastMentionedPriceChange": 11.89,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1986.0,
-        "preEarningsChange": 7.58,
+        "preEarningsChange": 7.35,
         "preEarningsFromDate": "20261221"
       }
     ],
@@ -4906,7 +4906,7 @@
         "lastMentionedPriceChange": 2.96,
         "lastMentionedPriceChangeType": "同日",
         "referenceClose": 200.0,
-        "preEarningsChange": -1.96,
+        "preEarningsChange": -0.99,
         "preEarningsFromDate": "20261221"
       },
       {
@@ -4932,7 +4932,7 @@
         "lastMentionedPriceChange": 1.94,
         "lastMentionedPriceChangeType": "同日",
         "referenceClose": 2265.0,
-        "preEarningsChange": 2.91,
+        "preEarningsChange": 2.86,
         "preEarningsFromDate": "20261221"
       },
       {
@@ -5749,7 +5749,7 @@
       {
         "code": "1383",
         "name": "ベルグアース",
-        "time": "15:00\n（予定）",
+        "time": "15:00\n（実績）",
         "type": "本決算",
         "lastMentioned": "20261118",
         "mentionCount": 1,
@@ -5762,7 +5762,7 @@
       {
         "code": "212A",
         "name": "フィットイージー",
-        "time": "15:30\n（予定）",
+        "time": "15:30\n（実績）",
         "type": "本決算",
         "lastMentioned": "20260612",
         "mentionCount": 1,
@@ -5775,7 +5775,7 @@
       {
         "code": "2424",
         "name": "ブラス",
-        "time": "16:30\n（予定）",
+        "time": "16:30\n（実績）",
         "type": "1Q",
         "lastMentioned": "20260914",
         "mentionCount": 1,
@@ -5786,9 +5786,22 @@
         "preEarningsFromDate": "20261208"
       },
       {
+        "code": "3843",
+        "name": "フリービット",
+        "time": "15:30\n（実績）",
+        "type": "2Q",
+        "lastMentioned": "20260618",
+        "mentionCount": 1,
+        "referenceClose": 2014.0,
+        "lastMentionedPriceChange": 2.21,
+        "lastMentionedPriceChangeType": "翌営業日",
+        "preEarningsChange": 0.6,
+        "preEarningsFromDate": "20261208"
+      },
+      {
         "code": "4174",
         "name": "アピリッツ",
-        "time": "15:30\n（予定）",
+        "time": "15:30\n（実績）",
         "type": "3Q",
         "lastMentioned": "20260909",
         "mentionCount": 1,
@@ -5801,7 +5814,7 @@
       {
         "code": "4431",
         "name": "スマレジ",
-        "time": "16:00\n（予定）",
+        "time": "16:00\n（実績）",
         "type": "2Q",
         "lastMentioned": "20260612",
         "mentionCount": 1,
@@ -5814,7 +5827,7 @@
       {
         "code": "4627",
         "name": "ナトコ",
-        "time": "15:30\n（予定）",
+        "time": "15:30\n（実績）",
         "type": "本決算",
         "lastMentioned": "20260904",
         "mentionCount": 1,
@@ -5827,7 +5840,7 @@
       {
         "code": "4666",
         "name": "パーク２４",
-        "time": "16:00\n（予定）",
+        "time": "16:00\n（実績）",
         "type": "本決算",
         "lastMentioned": "20260615",
         "mentionCount": 1,
@@ -5838,9 +5851,22 @@
         "preEarningsFromDate": "20261208"
       },
       {
+        "code": "4880",
+        "name": "セルソース",
+        "time": "15:30\n（実績）",
+        "type": "本決算",
+        "lastMentioned": "20260908",
+        "mentionCount": 1,
+        "referenceClose": 265.0,
+        "lastMentionedPriceChange": -1.5,
+        "lastMentionedPriceChangeType": "翌営業日",
+        "preEarningsChange": 3.92,
+        "preEarningsFromDate": "20261208"
+      },
+      {
         "code": "5079",
         "name": "ノバック",
-        "time": "16:00\n（予定）",
+        "time": "16:00\n（実績）",
         "type": "2Q",
         "lastMentioned": "20260609",
         "mentionCount": 1,
@@ -5853,7 +5879,7 @@
       {
         "code": "5136",
         "name": "ｔｒｉｐｌａ",
-        "time": "16:00\n（予定）",
+        "time": "15:30\n（実績）",
         "type": "本決算",
         "lastMentioned": "20260914",
         "mentionCount": 3,
@@ -5866,7 +5892,7 @@
       {
         "code": "5218",
         "name": "オハラ",
-        "time": "15:30\n（予定）",
+        "time": "15:30\n（実績）",
         "type": "本決算",
         "lastMentioned": "20260911",
         "mentionCount": 2,
@@ -5879,7 +5905,7 @@
       {
         "code": "604A",
         "name": "ビーエイブル",
-        "time": "未定",
+        "time": "15:30\n（実績）",
         "type": "1Q",
         "lastMentioned": "20260914",
         "mentionCount": 1,
@@ -5892,7 +5918,7 @@
       {
         "code": "6838",
         "name": "多摩川ホールディングス",
-        "time": "16:30\n（予定）",
+        "time": "16:00\n（実績）",
         "type": "本決算",
         "lastMentioned": "20260615",
         "mentionCount": 2,
@@ -5905,7 +5931,7 @@
       {
         "code": "7983",
         "name": "ミロク",
-        "time": "15:30\n（予定）",
+        "time": "15:30\n（実績）",
         "type": "本決算",
         "lastMentioned": "20260825",
         "mentionCount": 1,
@@ -5918,7 +5944,7 @@
       {
         "code": "9279",
         "name": "ギフトホールディングス",
-        "time": "15:30\n（予定）",
+        "time": "15:30\n（実績）",
         "type": "本決算",
         "lastMentioned": "20260615",
         "mentionCount": 2,
@@ -5933,7 +5959,7 @@
       {
         "code": "2678",
         "name": "アスクル",
-        "time": "15:30\n（予定）",
+        "time": "15:30\n（実績）",
         "type": "2Q",
         "lastMentioned": "20260703",
         "mentionCount": 1,
@@ -5945,6 +5971,16 @@
       }
     ],
     "20261222": [
+      {
+        "code": "4716",
+        "name": "日本オラクル",
+        "time": "15:30\n（予定）",
+        "type": "2Q",
+        "lastMentioned": "20260924",
+        "mentionCount": 1,
+        "lastMentionedPriceChange": 8.15,
+        "lastMentionedPriceChangeType": "翌営業日"
+      },
       {
         "code": "9253",
         "name": "スローガン",
@@ -6121,7 +6157,7 @@
         "code": "3186",
         "name": "ネクステージ",
         "time": "15:30\n（予定）",
-        "type": "本決算",
+        "type": "3Q",
         "lastMentioned": "20260706",
         "mentionCount": 2,
         "lastMentionedPriceChange": -7.87,
@@ -6334,6 +6370,16 @@
         "lastMentionedPriceChangeType": "翌営業日"
       },
       {
+        "code": "7219",
+        "name": "エッチ・ケー・エス",
+        "time": "15:30\n（予定）",
+        "type": "1Q",
+        "lastMentioned": "20260710",
+        "mentionCount": 1,
+        "lastMentionedPriceChange": 6.7,
+        "lastMentionedPriceChangeType": "翌営業日"
+      },
+      {
         "code": "7487",
         "name": "小津産業",
         "time": "15:30\n（予定）",
@@ -6388,8 +6434,10 @@
         "name": "スター・マイカ・ホールディングス",
         "time": "15:30\n（予定）",
         "type": "本決算",
-        "lastMentioned": "20260331",
-        "mentionCount": 1
+        "lastMentioned": "20261218",
+        "mentionCount": 2,
+        "lastMentionedPriceChange": -2.16,
+        "lastMentionedPriceChangeType": "翌営業日"
       },
       {
         "code": "3236",
@@ -6485,6 +6533,14 @@
       }
     ],
     "20270113": [
+      {
+        "code": "2653",
+        "name": "イオン九州",
+        "time": "15:30\n（予定）",
+        "type": "3Q",
+        "lastMentioned": "20260324",
+        "mentionCount": 1
+      },
       {
         "code": "2734",
         "name": "サーラコーポレーション",
@@ -6706,6 +6762,16 @@
         "lastMentionedPriceChangeType": "同日"
       },
       {
+        "code": "7453",
+        "name": "良品計画",
+        "time": "15:30\n（予定）",
+        "type": "1Q",
+        "lastMentioned": "20260710",
+        "mentionCount": 2,
+        "lastMentionedPriceChange": 16.84,
+        "lastMentionedPriceChangeType": "翌営業日"
+      },
+      {
         "code": "7581",
         "name": "サイゼリヤ",
         "time": "15:30\n（予定）",
@@ -6877,16 +6943,6 @@
         "lastMentioned": "20261015",
         "mentionCount": 1,
         "lastMentionedPriceChange": 22.52,
-        "lastMentionedPriceChangeType": "翌営業日"
-      },
-      {
-        "code": "5885",
-        "name": "ジーデップ・アドバンス",
-        "time": "15:30\n（予定）",
-        "type": "2Q",
-        "lastMentioned": "20261014",
-        "mentionCount": 2,
-        "lastMentionedPriceChange": -1.54,
         "lastMentionedPriceChangeType": "翌営業日"
       },
       {

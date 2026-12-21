@@ -12962,8 +12962,8 @@
         "isWatchlist": true,
         "lastMentioned": "20260907",
         "mentionCount": 1,
-        "lastMentionedPriceChange": 5.1,
-        "lastMentionedPriceChangeType": "翌営業日",
+        "lastMentionedPriceChange": 1.22,
+        "lastMentionedPriceChangeType": "同日",
         "referenceClose": 1747.0,
         "preEarningsChange": -1.96,
         "preEarningsFromDate": "20261130"
@@ -13080,8 +13080,8 @@
         "isWatchlist": true,
         "lastMentioned": "20260612",
         "mentionCount": 1,
-        "lastMentionedPriceChange": 9.47,
-        "lastMentionedPriceChangeType": "翌営業日",
+        "lastMentionedPriceChange": 0.0,
+        "lastMentionedPriceChangeType": "同日",
         "referenceClose": 332.0,
         "preEarningsChange": -2.92,
         "preEarningsFromDate": "20261204"
@@ -13163,47 +13163,50 @@
       {
         "code": "1383",
         "name": "ベルグアース",
-        "time": "15:00\n（予定）",
+        "time": "15:00\n（実績）",
         "type": "本決算",
         "isWatchlist": true,
         "lastMentioned": "20261118",
         "mentionCount": 1,
         "lastMentionedPriceChange": -0.16,
-        "lastMentionedPriceChangeType": "同日"
+        "lastMentionedPriceChangeType": "同日",
+        "referenceClose": 3000.0,
+        "preEarningsChange": -3.54,
+        "preEarningsFromDate": "20261208"
+      },
+      {
+        "code": "3195",
+        "name": "ジェネレーションパス",
+        "time": "15:00\n（実績）",
+        "type": "本決算",
+        "isWatchlist": false
       },
       {
         "code": "3665",
         "name": "エニグモ",
-        "time": "15:00\n（予定）",
+        "time": "15:00\n（実績）",
         "type": "3Q",
-        "isWatchlist": false
-      },
-      {
-        "code": "3988",
-        "name": "ＳＹＳホールディングス",
-        "time": "15:00\n（予定）",
-        "type": "1Q",
         "isWatchlist": false
       },
       {
         "code": "5248",
         "name": "テクノロジーズ",
-        "time": "15:00\n（予定）",
-        "type": "3Q",
-        "isWatchlist": false
-      },
-      {
-        "code": "7073",
-        "name": "ジェイック",
-        "time": "13:00\n（予定）",
+        "time": "15:00\n（実績）",
         "type": "3Q",
         "isWatchlist": false
       },
       {
         "code": "7604",
         "name": "梅の花グループ",
-        "time": "13:00\n（予定）",
+        "time": "13:00\n（実績）",
         "type": "2Q",
+        "isWatchlist": false
+      },
+      {
+        "code": "7810",
+        "name": "クロスフォー",
+        "time": "15:04\n（実績）",
+        "type": "1Q",
         "isWatchlist": false
       }
     ],
@@ -13211,7 +13214,7 @@
       {
         "code": "6905",
         "name": "コーセル",
-        "time": "11:30\n（予定）",
+        "time": "11:30\n（実績）",
         "type": "2Q",
         "isWatchlist": false
       }
@@ -13295,7 +13298,9 @@
         "type": "1Q",
         "isWatchlist": true,
         "lastMentioned": "20260925",
-        "mentionCount": 1
+        "mentionCount": 1,
+        "lastMentionedPriceChange": -6.2,
+        "lastMentionedPriceChangeType": "同日"
       },
       {
         "code": "9946",
@@ -13313,7 +13318,9 @@
         "type": "3Q",
         "isWatchlist": true,
         "lastMentioned": "20261007",
-        "mentionCount": 2
+        "mentionCount": 2,
+        "lastMentionedPriceChange": -1.86,
+        "lastMentionedPriceChangeType": "同日"
       },
       {
         "code": "8278",
@@ -13396,7 +13403,9 @@
         "type": "本決算",
         "isWatchlist": true,
         "lastMentioned": "20260707",
-        "mentionCount": 1
+        "mentionCount": 1,
+        "lastMentionedPriceChange": 0.45,
+        "lastMentionedPriceChangeType": "同日"
       },
       {
         "code": "3048",
@@ -13427,13 +13436,22 @@
         "isWatchlist": false
       },
       {
+        "code": "7227",
+        "name": "アスカ",
+        "time": "15:00\n（予定）",
+        "type": "3Q",
+        "isWatchlist": false
+      },
+      {
         "code": "7434",
         "name": "オータケ",
         "time": "13:00\n（予定）",
         "type": "2Q",
         "isWatchlist": true,
         "lastMentioned": "20261127",
-        "mentionCount": 1
+        "mentionCount": 1,
+        "lastMentionedPriceChange": 0.82,
+        "lastMentionedPriceChangeType": "同日"
       },
       {
         "code": "7601",
@@ -13584,7 +13602,9 @@
         "type": "本決算",
         "isWatchlist": true,
         "lastMentioned": "20261005",
-        "mentionCount": 1
+        "mentionCount": 1,
+        "lastMentionedPriceChange": 2.66,
+        "lastMentionedPriceChangeType": "同日"
       },
       {
         "code": "6521",
@@ -13635,7 +13655,9 @@
         "type": "3Q",
         "isWatchlist": true,
         "lastMentioned": "20260914",
-        "mentionCount": 1
+        "mentionCount": 1,
+        "lastMentionedPriceChange": 0.41,
+        "lastMentionedPriceChangeType": "同日"
       },
       {
         "code": "7847",
@@ -13644,7 +13666,9 @@
         "type": "3Q",
         "isWatchlist": true,
         "lastMentioned": "20261001",
-        "mentionCount": 1
+        "mentionCount": 1,
+        "lastMentionedPriceChange": -1.17,
+        "lastMentionedPriceChangeType": "同日"
       },
       {
         "code": "8203",
@@ -13688,7 +13712,9 @@
         "type": "本決算",
         "isWatchlist": true,
         "lastMentioned": "20260706",
-        "mentionCount": 1
+        "mentionCount": 1,
+        "lastMentionedPriceChange": 4.98,
+        "lastMentionedPriceChangeType": "同日"
       }
     ],
     "20270115": [
