@@ -8260,6 +8260,32 @@
         "l": 2176.0,
         "c": 2205.0
       }
+    },
+    "3843": {
+      "name": "フリービット",
+      "nextDay": {
+        "date": "20261216",
+        "o": 1964.0,
+        "h": 1964.0,
+        "l": 1781.0,
+        "c": 1838.0
+      },
+      "nextDayHigh": 1964.0,
+      "nextDayHighTime": null,
+      "nextDayClose": 1838.0
+    },
+    "4880": {
+      "name": "セルソース",
+      "nextDay": {
+        "date": "20261216",
+        "o": 250.0,
+        "h": 251.0,
+        "l": 223.0,
+        "c": 225.0
+      },
+      "nextDayHigh": 251.0,
+      "nextDayHighTime": null,
+      "nextDayClose": 225.0
     }
   },
   "20261216": {},
