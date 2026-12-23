@@ -8416,17 +8416,23 @@
       "ptsOpen": 781.0,
       "ptsOpenTime": "17:00　12/23",
       "ptsHighEarly": 790.0,
-      "ptsHighEarlyTime": "17:03　12/23"
+      "ptsHighEarlyTime": "17:03　12/23",
+      "ptsHighFinal": 803.0,
+      "ptsHighFinalTime": "17:17　12/23"
     },
     "7624": {
       "name": "ＮａＩＴＯ",
       "ptsOpen": 180.0,
       "ptsOpenTime": "17:00　12/23",
       "ptsHighEarly": 186.0,
-      "ptsHighEarlyTime": "17:01　12/23"
+      "ptsHighEarlyTime": "17:01　12/23",
+      "ptsHighFinal": 186.0,
+      "ptsHighFinalTime": "17:01　12/23"
     },
     "9976": {
-      "name": "セキチュー"
+      "name": "セキチュー",
+      "ptsHighFinal": 1100.0,
+      "ptsHighFinalTime": "18:49　12/23"
     }
   }
 }
