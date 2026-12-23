@@ -8374,7 +8374,10 @@
           10750.0,
           "12/22 23:58"
         ]
-      }
+      },
+      "nextDayHigh": 11345.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 11085.0
     },
     "9253": {
       "name": "スローガン",
@@ -8401,7 +8404,10 @@
           870.0,
           "12/22 23:53"
         ]
-      }
+      },
+      "nextDayHigh": 859.0,
+      "nextDayHighTime": "09:03",
+      "nextDayClose": 832.0
     }
   }
 }
