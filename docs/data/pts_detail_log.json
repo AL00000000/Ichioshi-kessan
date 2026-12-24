@@ -8516,10 +8516,14 @@
   },
   "20261224": {
     "7068": {
-      "name": "フィードフォースグループ"
+      "name": "フィードフォースグループ",
+      "ptsHighFinal": 575.0,
+      "ptsHighFinalTime": "17:07　12/24"
     },
     "8227": {
-      "name": "しまむら"
+      "name": "しまむら",
+      "ptsHighFinal": 3318.0,
+      "ptsHighFinalTime": "17:06　12/24"
     }
   }
 }
