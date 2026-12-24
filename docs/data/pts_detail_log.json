@@ -8452,7 +8452,10 @@
           790.0,
           "12/23 23:55"
         ]
-      }
+      },
+      "nextDayHigh": 856.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 827.0
     },
     "7624": {
       "name": "ＮａＩＴＯ",
@@ -8479,7 +8482,10 @@
           178.1,
           "12/23 23:57"
         ]
-      }
+      },
+      "nextDayHigh": 184.0,
+      "nextDayHighTime": "09:06",
+      "nextDayClose": 166.0
     },
     "9976": {
       "name": "セキチュー",
@@ -8502,7 +8508,10 @@
           1100.0,
           "12/23 18:49"
         ]
-      }
+      },
+      "nextDayHigh": 1075.0,
+      "nextDayHighTime": "09:41",
+      "nextDayClose": 1064.0
     }
   }
 }
