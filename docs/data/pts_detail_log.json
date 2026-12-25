@@ -8594,7 +8594,10 @@
           575.0,
           "12/24 23:05"
         ]
-      }
+      },
+      "nextDayHigh": 575.0,
+      "nextDayHighTime": "15:30",
+      "nextDayClose": 575.0
     },
     "8227": {
       "name": "しまむら",
@@ -8617,7 +8620,10 @@
           3308.3,
           "12/24 23:35"
         ]
-      }
+      },
+      "nextDayHigh": 3370.0,
+      "nextDayHighTime": "09:38",
+      "nextDayClose": 3327.0
     }
   }
 }

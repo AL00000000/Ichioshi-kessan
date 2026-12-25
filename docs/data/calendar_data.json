@@ -16,8 +16,8 @@
         "lastMentionedPriceChange": -2.24,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 4130.0,
-        "preEarningsChange": 60.51,
-        "preEarningsFromDate": "20261224"
+        "preEarningsChange": 1.35,
+        "preEarningsFromDate": "20260630"
       },
       {
         "code": "3321",
@@ -29,8 +29,8 @@
         "lastMentionedPriceChange": -4.29,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1860.0,
-        "preEarningsChange": -1.95,
-        "preEarningsFromDate": "20261224"
+        "preEarningsChange": 6.04,
+        "preEarningsFromDate": "20260630"
       }
     ],
     "20260707": [
@@ -44,8 +44,8 @@
         "lastMentionedPriceChange": 7.12,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1548.0,
-        "preEarningsChange": 5.16,
-        "preEarningsFromDate": "20260630"
+        "preEarningsChange": 13.91,
+        "preEarningsFromDate": "20261225"
       },
       {
         "code": "5243",
@@ -57,8 +57,8 @@
         "lastMentionedPriceChange": -16.25,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 2219.0,
-        "preEarningsChange": 15.57,
-        "preEarningsFromDate": "20260630"
+        "preEarningsChange": -14.03,
+        "preEarningsFromDate": "20261225"
       },
       {
         "code": "6469",
@@ -70,8 +70,8 @@
         "lastMentionedPriceChange": 6.71,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 2735.0,
-        "preEarningsChange": 7.51,
-        "preEarningsFromDate": "20260630"
+        "preEarningsChange": 15.99,
+        "preEarningsFromDate": "20261225"
       },
       {
         "code": "9651",
@@ -83,8 +83,8 @@
         "lastMentionedPriceChange": -0.69,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1800.0,
-        "preEarningsChange": 5.26,
-        "preEarningsFromDate": "20260630"
+        "preEarningsChange": -4.81,
+        "preEarningsFromDate": "20261225"
       }
     ],
     "20260708": [
@@ -294,7 +294,7 @@
         "type": "本決算",
         "lastMentioned": "20260630",
         "mentionCount": 1,
-        "lastMentionedPriceChange": 19.23,
+        "lastMentionedPriceChange": -0.25,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 479.0,
         "preEarningsChange": 3.46,
@@ -346,7 +346,7 @@
         "type": "本決算",
         "lastMentioned": "20260630",
         "mentionCount": 1,
-        "lastMentionedPriceChange": 1.02,
+        "lastMentionedPriceChange": 0.54,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1835.0,
         "preEarningsChange": 1.61,
@@ -1479,8 +1479,8 @@
         "lastMentionedPriceChange": -0.64,
         "lastMentionedPriceChangeType": "同日",
         "referenceClose": 2065.0,
-        "preEarningsChange": -0.34,
-        "preEarningsFromDate": "20260806"
+        "preEarningsChange": 0.39,
+        "preEarningsFromDate": "20260805"
       }
     ],
     "20260814": [
@@ -2301,7 +2301,7 @@
         "type": "2Q",
         "lastMentioned": "20260629",
         "mentionCount": 2,
-        "lastMentionedPriceChange": -0.21,
+        "lastMentionedPriceChange": 0.81,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 3153.0,
         "preEarningsChange": -1.1,
@@ -2319,8 +2319,8 @@
         "lastMentionedPriceChange": 4.44,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1584.0,
-        "preEarningsChange": -1.0,
-        "preEarningsFromDate": "20260918"
+        "preEarningsChange": -2.28,
+        "preEarningsFromDate": "20260917"
       },
       {
         "code": "3607",
@@ -2332,8 +2332,8 @@
         "lastMentionedPriceChange": 4.66,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 373.0,
-        "preEarningsChange": 1.36,
-        "preEarningsFromDate": "20260918"
+        "preEarningsChange": 3.32,
+        "preEarningsFromDate": "20260917"
       },
       {
         "code": "7068",
@@ -2345,8 +2345,8 @@
         "lastMentionedPriceChange": 1.87,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 602.0,
-        "preEarningsChange": -2.27,
-        "preEarningsFromDate": "20260918"
+        "preEarningsChange": -1.63,
+        "preEarningsFromDate": "20260917"
       },
       {
         "code": "9253",
@@ -2358,8 +2358,8 @@
         "lastMentionedPriceChange": -2.92,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 833.0,
-        "preEarningsChange": 9.89,
-        "preEarningsFromDate": "20260918"
+        "preEarningsChange": 14.42,
+        "preEarningsFromDate": "20260911"
       },
       {
         "code": "9976",
@@ -2372,7 +2372,7 @@
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1123.0,
         "preEarningsChange": -1.66,
-        "preEarningsFromDate": "20260918"
+        "preEarningsFromDate": "20260917"
       }
     ],
     "20260930": [
@@ -2383,7 +2383,7 @@
         "type": "1Q",
         "lastMentioned": "20260630",
         "mentionCount": 1,
-        "lastMentionedPriceChange": 11.6,
+        "lastMentionedPriceChange": 0.57,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1440.0,
         "preEarningsChange": 11.63,
@@ -2409,7 +2409,7 @@
         "type": "2Q",
         "lastMentioned": "20260630",
         "mentionCount": 1,
-        "lastMentionedPriceChange": -2.74,
+        "lastMentionedPriceChange": -1.53,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 3090.0,
         "preEarningsChange": -2.52,
@@ -2548,8 +2548,8 @@
         "lastMentionedPriceChange": -7.87,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 2839.0,
-        "preEarningsChange": 10.34,
-        "preEarningsFromDate": "20261224"
+        "preEarningsChange": 1.39,
+        "preEarningsFromDate": "20260929"
       },
       {
         "code": "3377",
@@ -2558,11 +2558,11 @@
         "type": "3Q",
         "lastMentioned": "20260629",
         "mentionCount": 1,
-        "lastMentionedPriceChange": -0.69,
+        "lastMentionedPriceChange": -0.52,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 414.0,
-        "preEarningsChange": -4.17,
-        "preEarningsFromDate": "20261224"
+        "preEarningsChange": 5.08,
+        "preEarningsFromDate": "20260929"
       },
       {
         "code": "3498",
@@ -2574,8 +2574,8 @@
         "lastMentionedPriceChange": 3.06,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 7410.0,
-        "preEarningsChange": 25.59,
-        "preEarningsFromDate": "20261224"
+        "preEarningsChange": -1.2,
+        "preEarningsFromDate": "20260929"
       },
       {
         "code": "3612",
@@ -2587,8 +2587,8 @@
         "lastMentionedPriceChange": 0.19,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1517.0,
-        "preEarningsChange": 3.2,
-        "preEarningsFromDate": "20261224"
+        "preEarningsChange": -2.88,
+        "preEarningsFromDate": "20260929"
       }
     ],
     "20261006": [
@@ -2602,8 +2602,8 @@
         "lastMentionedPriceChange": 7.12,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1397.0,
-        "preEarningsChange": -1.2,
-        "preEarningsFromDate": "20260929"
+        "preEarningsChange": 2.8,
+        "preEarningsFromDate": "20261225"
       },
       {
         "code": "2734",
@@ -2615,8 +2615,8 @@
         "lastMentionedPriceChange": 3.12,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1165.0,
-        "preEarningsChange": -2.92,
-        "preEarningsFromDate": "20260929"
+        "preEarningsChange": 9.49,
+        "preEarningsFromDate": "20261225"
       },
       {
         "code": "5243",
@@ -2628,8 +2628,8 @@
         "lastMentionedPriceChange": 3.15,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 3850.0,
-        "preEarningsChange": 20.69,
-        "preEarningsFromDate": "20260929"
+        "preEarningsChange": 49.17,
+        "preEarningsFromDate": "20261225"
       },
       {
         "code": "6469",
@@ -2641,8 +2641,8 @@
         "lastMentionedPriceChange": 18.28,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 3105.0,
-        "preEarningsChange": 8.41,
-        "preEarningsFromDate": "20260929"
+        "preEarningsChange": 31.68,
+        "preEarningsFromDate": "20261225"
       }
     ],
     "20261007": [
@@ -2798,7 +2798,7 @@
         "type": "1Q",
         "lastMentioned": "20260630",
         "mentionCount": 1,
-        "lastMentionedPriceChange": 1.02,
+        "lastMentionedPriceChange": 0.54,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1889.0,
         "preEarningsChange": 1.29,
@@ -3374,7 +3374,7 @@
         "type": "1Q",
         "lastMentioned": "20260630",
         "mentionCount": 1,
-        "lastMentionedPriceChange": 19.23,
+        "lastMentionedPriceChange": -0.25,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 451.0,
         "preEarningsChange": 2.5,
@@ -3571,7 +3571,7 @@
         "type": "2Q",
         "lastMentioned": "20260630",
         "mentionCount": 1,
-        "lastMentionedPriceChange": -2.34,
+        "lastMentionedPriceChange": -1.66,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 2191.5,
         "preEarningsChange": 0.8,
@@ -4118,7 +4118,7 @@
         "type": "2Q",
         "lastMentioned": "20260928",
         "mentionCount": 1,
-        "lastMentionedPriceChange": -0.15,
+        "lastMentionedPriceChange": 2.34,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 3099.0,
         "preEarningsChange": -3.97,
@@ -4815,8 +4815,8 @@
         "lastMentionedPriceChange": 0.57,
         "lastMentionedPriceChangeType": "同日",
         "referenceClose": 1610.0,
-        "preEarningsChange": 3.54,
-        "preEarningsFromDate": "20261106"
+        "preEarningsChange": 2.22,
+        "preEarningsFromDate": "20261105"
       },
       {
         "code": "3696",
@@ -4828,8 +4828,8 @@
         "lastMentionedPriceChange": -0.64,
         "lastMentionedPriceChangeType": "同日",
         "referenceClose": 2146.0,
-        "preEarningsChange": 6.71,
-        "preEarningsFromDate": "20261106"
+        "preEarningsChange": -0.09,
+        "preEarningsFromDate": "20261105"
       },
       {
         "code": "3796",
@@ -4841,8 +4841,8 @@
         "lastMentionedPriceChange": 21.0,
         "lastMentionedPriceChangeType": "同日",
         "referenceClose": 267.0,
-        "preEarningsChange": 1.14,
-        "preEarningsFromDate": "20261106"
+        "preEarningsChange": 1.91,
+        "preEarningsFromDate": "20261105"
       },
       {
         "code": "3965",
@@ -4852,8 +4852,8 @@
         "lastMentioned": "20260324",
         "mentionCount": 1,
         "referenceClose": 918.0,
-        "preEarningsChange": 9.55,
-        "preEarningsFromDate": "20261106"
+        "preEarningsChange": 7.37,
+        "preEarningsFromDate": "20261105"
       },
       {
         "code": "5139",
@@ -4865,8 +4865,8 @@
         "lastMentionedPriceChange": -2.77,
         "lastMentionedPriceChangeType": "同日",
         "referenceClose": 898.0,
-        "preEarningsChange": 1.01,
-        "preEarningsFromDate": "20261106"
+        "preEarningsChange": -2.29,
+        "preEarningsFromDate": "20261105"
       },
       {
         "code": "5986",
@@ -4878,8 +4878,8 @@
         "lastMentionedPriceChange": 0.38,
         "lastMentionedPriceChangeType": "同日",
         "referenceClose": 262.0,
-        "preEarningsChange": 10.08,
-        "preEarningsFromDate": "20261106"
+        "preEarningsChange": 3.15,
+        "preEarningsFromDate": "20261105"
       },
       {
         "code": "8562",
@@ -4891,8 +4891,8 @@
         "lastMentionedPriceChange": -0.58,
         "lastMentionedPriceChangeType": "同日",
         "referenceClose": 335.0,
-        "preEarningsChange": 11.3,
-        "preEarningsFromDate": "20261106"
+        "preEarningsChange": 3.4,
+        "preEarningsFromDate": "20261105"
       }
     ],
     "20261113": [
@@ -5040,8 +5040,8 @@
         "lastMentionedPriceChange": 6.49,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 5061.0,
-        "preEarningsChange": -3.75,
-        "preEarningsFromDate": "20261112"
+        "preEarningsChange": -3.6,
+        "preEarningsFromDate": "20261225"
       }
     ],
     "20261126": [
@@ -6015,7 +6015,7 @@
         "type": "3Q",
         "lastMentioned": "20260928",
         "mentionCount": 2,
-        "lastMentionedPriceChange": -3.51,
+        "lastMentionedPriceChange": 8.38,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 171.0,
         "preEarningsChange": 6.21,
@@ -6028,7 +6028,7 @@
         "type": "3Q",
         "lastMentioned": "20260929",
         "mentionCount": 2,
-        "lastMentionedPriceChange": -2.76,
+        "lastMentionedPriceChange": -0.09,
         "lastMentionedPriceChangeType": "翌営業日",
         "referenceClose": 1125.0,
         "preEarningsChange": 4.85,
@@ -6045,8 +6045,8 @@
         "mentionCount": 1,
         "lastMentionedPriceChange": 1.87,
         "lastMentionedPriceChangeType": "翌営業日",
-        "referenceClose": 496.0,
-        "preEarningsChange": 3.33,
+        "referenceClose": 495.0,
+        "preEarningsChange": 3.12,
         "preEarningsFromDate": "20261217"
       },
       {
@@ -6056,10 +6056,10 @@
         "type": "3Q",
         "lastMentioned": "20260629",
         "mentionCount": 2,
-        "lastMentionedPriceChange": -0.21,
+        "lastMentionedPriceChange": 0.81,
         "lastMentionedPriceChangeType": "翌営業日",
-        "referenceClose": 3316.0,
-        "preEarningsChange": -0.03,
+        "referenceClose": 3304.0,
+        "preEarningsChange": -0.39,
         "preEarningsFromDate": "20261217"
       }
     ],
@@ -6072,7 +6072,10 @@
         "lastMentioned": "20261120",
         "mentionCount": 3,
         "lastMentionedPriceChange": 16.29,
-        "lastMentionedPriceChangeType": "翌営業日"
+        "lastMentionedPriceChangeType": "翌営業日",
+        "referenceClose": 1890.0,
+        "preEarningsChange": 2.16,
+        "preEarningsFromDate": "20261218"
       },
       {
         "code": "6264",
@@ -6082,7 +6085,10 @@
         "lastMentioned": "20261009",
         "mentionCount": 2,
         "lastMentionedPriceChange": 1.43,
-        "lastMentionedPriceChangeType": "翌営業日"
+        "lastMentionedPriceChangeType": "翌営業日",
+        "referenceClose": 1462.0,
+        "preEarningsChange": -4.26,
+        "preEarningsFromDate": "20261218"
       },
       {
         "code": "7545",
@@ -6090,7 +6096,10 @@
         "time": "16:30\n（予定）",
         "type": "3Q",
         "lastMentioned": "20260402",
-        "mentionCount": 1
+        "mentionCount": 1,
+        "referenceClose": 1756.0,
+        "preEarningsChange": -0.17,
+        "preEarningsFromDate": "20261218"
       },
       {
         "code": "8233",
@@ -6099,8 +6108,11 @@
         "type": "3Q",
         "lastMentioned": "20260630",
         "mentionCount": 1,
-        "lastMentionedPriceChange": -2.34,
-        "lastMentionedPriceChangeType": "翌営業日"
+        "lastMentionedPriceChange": -1.66,
+        "lastMentionedPriceChangeType": "翌営業日",
+        "referenceClose": 1960.0,
+        "preEarningsChange": 0.18,
+        "preEarningsFromDate": "20261218"
       }
     ],
     "20261228": [
@@ -6111,7 +6123,7 @@
         "type": "2Q",
         "lastMentioned": "20260630",
         "mentionCount": 1,
-        "lastMentionedPriceChange": 11.6,
+        "lastMentionedPriceChange": 0.57,
         "lastMentionedPriceChangeType": "翌営業日"
       },
       {
@@ -6121,7 +6133,7 @@
         "type": "3Q",
         "lastMentioned": "20260630",
         "mentionCount": 1,
-        "lastMentionedPriceChange": -2.74,
+        "lastMentionedPriceChange": -1.53,
         "lastMentionedPriceChangeType": "翌営業日"
       },
       {
@@ -6599,7 +6611,7 @@
         "type": "本決算",
         "lastMentioned": "20260629",
         "mentionCount": 1,
-        "lastMentionedPriceChange": -0.69,
+        "lastMentionedPriceChange": -0.52,
         "lastMentionedPriceChangeType": "翌営業日"
       },
       {
@@ -6721,7 +6733,7 @@
         "type": "2Q",
         "lastMentioned": "20260630",
         "mentionCount": 1,
-        "lastMentionedPriceChange": 19.23,
+        "lastMentionedPriceChange": -0.25,
         "lastMentionedPriceChangeType": "翌営業日"
       },
       {
