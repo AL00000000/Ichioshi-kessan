@@ -8628,20 +8628,28 @@
   },
   "20261225": {
     "3321": {
-      "name": "ミタチ産業"
+      "name": "ミタチ産業",
+      "ptsHighFinal": 1900.0,
+      "ptsHighFinalTime": "17:08　12/25"
     },
     "6264": {
       "name": "マルマエ",
       "ptsOpen": 1500.0,
       "ptsOpenTime": "17:00　12/25",
       "ptsHighEarly": 1500.0,
-      "ptsHighEarlyTime": "17:00　12/25"
+      "ptsHighEarlyTime": "17:00　12/25",
+      "ptsHighFinal": 1500.0,
+      "ptsHighFinalTime": "17:00　12/25"
     },
     "7545": {
-      "name": "西松屋チェーン"
+      "name": "西松屋チェーン",
+      "ptsHighFinal": 1795.0,
+      "ptsHighFinalTime": "17:17　12/25"
     },
     "8233": {
-      "name": "高島屋"
+      "name": "高島屋",
+      "ptsHighFinal": 1941.0,
+      "ptsHighFinalTime": "19:10　12/25"
     }
   }
 }
