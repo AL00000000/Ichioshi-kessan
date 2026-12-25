@@ -8625,5 +8625,23 @@
       "nextDayHighTime": "09:38",
       "nextDayClose": 3327.0
     }
+  },
+  "20261225": {
+    "3321": {
+      "name": "ミタチ産業"
+    },
+    "6264": {
+      "name": "マルマエ",
+      "ptsOpen": 1500.0,
+      "ptsOpenTime": "17:00　12/25",
+      "ptsHighEarly": 1500.0,
+      "ptsHighEarlyTime": "17:00　12/25"
+    },
+    "7545": {
+      "name": "西松屋チェーン"
+    },
+    "8233": {
+      "name": "高島屋"
+    }
   }
 }
