@@ -8698,7 +8698,10 @@
           1899.8,
           "12/25 23:33"
         ]
-      }
+      },
+      "nextDayHigh": 1923.0,
+      "nextDayHighTime": "09:01",
+      "nextDayClose": 1873.0
     },
     "6264": {
       "name": "マルマエ",
@@ -8725,7 +8728,10 @@
           1486.0,
           "12/25 23:58"
         ]
-      }
+      },
+      "nextDayHigh": 1521.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 1475.0
     },
     "7545": {
       "name": "西松屋チェーン",
@@ -8748,7 +8754,10 @@
           1776.1,
           "12/25 23:09"
         ]
-      }
+      },
+      "nextDayHigh": 1798.0,
+      "nextDayHighTime": "09:02",
+      "nextDayClose": 1785.0
     },
     "8233": {
       "name": "高島屋",
@@ -8771,7 +8780,10 @@
           1930.0,
           "12/25 23:56"
         ]
-      }
+      },
+      "nextDayHigh": 2008.5,
+      "nextDayHighTime": "09:01",
+      "nextDayClose": 1976.5
     }
   }
 }
