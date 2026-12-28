@@ -8792,41 +8792,55 @@
       "ptsOpen": 1959.0,
       "ptsOpenTime": "17:00　12/28",
       "ptsHighEarly": 1959.0,
-      "ptsHighEarlyTime": "17:00　12/28"
+      "ptsHighEarlyTime": "17:00　12/28",
+      "ptsHighFinal": 1959.0,
+      "ptsHighFinalTime": "17:00　12/28"
     },
     "2685": {
-      "name": "アンドエスティＨＤ"
+      "name": "アンドエスティＨＤ",
+      "ptsHighFinal": 2818.5,
+      "ptsHighFinalTime": "19:30　12/28"
     },
     "3549": {
       "name": "クスリのアオキホールディングス",
       "ptsOpen": 5205.0,
       "ptsOpenTime": "17:00　12/28",
       "ptsHighEarly": 5298.0,
-      "ptsHighEarlyTime": "17:02　12/28"
+      "ptsHighEarlyTime": "17:02　12/28",
+      "ptsHighFinal": 5298.0,
+      "ptsHighFinalTime": "17:02　12/28"
     },
     "4825": {
       "name": "ウェザーニューズ",
       "ptsOpen": 1743.0,
       "ptsOpenTime": "17:02　12/28",
       "ptsHighEarly": 1743.0,
-      "ptsHighEarlyTime": "17:02　12/28"
+      "ptsHighEarlyTime": "17:02　12/28",
+      "ptsHighFinal": 1770.0,
+      "ptsHighFinalTime": "22:32　12/28"
     },
     "6279": {
       "name": "瑞光",
       "ptsOpen": 1039.0,
       "ptsOpenTime": "17:00　12/28",
       "ptsHighEarly": 1039.0,
-      "ptsHighEarlyTime": "17:00　12/28"
+      "ptsHighEarlyTime": "17:00　12/28",
+      "ptsHighFinal": 1039.0,
+      "ptsHighFinalTime": "17:00　12/28"
     },
     "9651": {
-      "name": "日本プロセス"
+      "name": "日本プロセス",
+      "ptsHighFinal": 1879.0,
+      "ptsHighFinalTime": "17:31　12/28"
     },
     "9872": {
       "name": "北恵",
       "ptsOpen": 883.0,
       "ptsOpenTime": "17:04　12/28",
       "ptsHighEarly": 883.0,
-      "ptsHighEarlyTime": "17:04　12/28"
+      "ptsHighEarlyTime": "17:04　12/28",
+      "ptsHighFinal": 888.0,
+      "ptsHighFinalTime": "18:55　12/28"
     }
   }
 }
