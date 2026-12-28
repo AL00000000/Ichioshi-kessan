@@ -13232,30 +13232,30 @@
       {
         "code": "3333",
         "name": "あさひ",
-        "time": "13:00\n（予定）",
+        "time": "13:00\n（実績）",
         "type": "3Q",
         "isWatchlist": false
       },
       {
         "code": "7921",
         "name": "ＴＡＫＡＲＡ　＆　ＣＯＭＰＡＮＹ",
-        "time": "15:00\n（予定）",
+        "time": "15:00\n（実績）",
         "type": "2Q",
         "isWatchlist": false
       }
     ],
     "20261228": [
       {
-        "code": "2796",
-        "name": "ファーマライズホールディングス",
-        "time": "12:30\n（予定）",
-        "type": "2Q",
+        "code": "3035",
+        "name": "ケイティケイ",
+        "time": "14:00\n（実績）",
+        "type": "1Q",
         "isWatchlist": false
       },
       {
         "code": "8011",
         "name": "三陽商会",
-        "time": "11:00\n（予定）",
+        "time": "11:00\n（実績）",
         "type": "3Q",
         "isWatchlist": false
       }
@@ -13400,7 +13400,7 @@
         "code": "2734",
         "name": "サーラコーポレーション",
         "time": "15:00\n（予定）",
-        "type": "本決算",
+        "type": "3Q",
         "isWatchlist": true,
         "lastMentioned": "20260707",
         "mentionCount": 1,
