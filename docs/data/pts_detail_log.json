@@ -8785,5 +8785,48 @@
       "nextDayHighTime": "09:01",
       "nextDayClose": 1976.5
     }
+  },
+  "20261228": {
+    "192A": {
+      "name": "インテグループ",
+      "ptsOpen": 1959.0,
+      "ptsOpenTime": "17:00　12/28",
+      "ptsHighEarly": 1959.0,
+      "ptsHighEarlyTime": "17:00　12/28"
+    },
+    "2685": {
+      "name": "アンドエスティＨＤ"
+    },
+    "3549": {
+      "name": "クスリのアオキホールディングス",
+      "ptsOpen": 5205.0,
+      "ptsOpenTime": "17:00　12/28",
+      "ptsHighEarly": 5298.0,
+      "ptsHighEarlyTime": "17:02　12/28"
+    },
+    "4825": {
+      "name": "ウェザーニューズ",
+      "ptsOpen": 1743.0,
+      "ptsOpenTime": "17:02　12/28",
+      "ptsHighEarly": 1743.0,
+      "ptsHighEarlyTime": "17:02　12/28"
+    },
+    "6279": {
+      "name": "瑞光",
+      "ptsOpen": 1039.0,
+      "ptsOpenTime": "17:00　12/28",
+      "ptsHighEarly": 1039.0,
+      "ptsHighEarlyTime": "17:00　12/28"
+    },
+    "9651": {
+      "name": "日本プロセス"
+    },
+    "9872": {
+      "name": "北恵",
+      "ptsOpen": 883.0,
+      "ptsOpenTime": "17:04　12/28",
+      "ptsHighEarly": 883.0,
+      "ptsHighEarlyTime": "17:04　12/28"
+    }
   }
 }
