@@ -8895,7 +8895,10 @@
           1959.0,
           "12/28 22:39"
         ]
-      }
+      },
+      "nextDayHigh": 1959.0,
+      "nextDayHighTime": "15:30",
+      "nextDayClose": 1959.0
     },
     "2685": {
       "name": "アンドエスティＨＤ",
@@ -8918,7 +8921,10 @@
           2815.0,
           "12/28 23:34"
         ]
-      }
+      },
+      "nextDayHigh": 2970.0,
+      "nextDayHighTime": "09:10",
+      "nextDayClose": 2871.0
     },
     "3549": {
       "name": "クスリのアオキホールディングス",
@@ -8945,7 +8951,10 @@
           5199.0,
           "12/28 23:55"
         ]
-      }
+      },
+      "nextDayHigh": 5375.0,
+      "nextDayHighTime": "10:18",
+      "nextDayClose": 5277.0
     },
     "4825": {
       "name": "ウェザーニューズ",
@@ -8972,7 +8981,10 @@
           1768.0,
           "12/28 23:58"
         ]
-      }
+      },
+      "nextDayHigh": 1812.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 1780.0
     },
     "6279": {
       "name": "瑞光",
@@ -8999,7 +9011,10 @@
           820.0,
           "12/28 23:58"
         ]
-      }
+      },
+      "nextDayHigh": 897.0,
+      "nextDayHighTime": "14:13",
+      "nextDayClose": 890.0
     },
     "9651": {
       "name": "日本プロセス",
@@ -9022,7 +9037,10 @@
           1879.0,
           "12/28 22:39"
         ]
-      }
+      },
+      "nextDayHigh": 1887.0,
+      "nextDayHighTime": "09:04",
+      "nextDayClose": 1885.0
     },
     "9872": {
       "name": "北恵",
@@ -9049,7 +9067,10 @@
           884.0,
           "12/28 22:40"
         ]
-      }
+      },
+      "nextDayHigh": 909.0,
+      "nextDayHighTime": "09:00",
+      "nextDayClose": 880.0
     }
   }
 }
