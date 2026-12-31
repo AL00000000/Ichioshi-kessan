@@ -83,6 +83,9 @@ def main():
                 if day != today:
                     print(f"表示が{day}の値のため保存しない(休場日など)")
                     return 0
+                if asof < "08:00":  # 夜間の終わり(06:00ごろ)のまま止まっている=今日はPTSが動いていない(2026-12-31)
+                    print(f"表示が{asof}現在のまま動いていないため保存しない(休場日など)")
+                    return 0
                 if kind == "decrease" and page == 1 and not FROM <= asof <= TO:
                     print(f"{asof}現在の値で{at}から離れているため保存しない", file=sys.stderr)
                     return 1
